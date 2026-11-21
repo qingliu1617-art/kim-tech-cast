@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Fri, 20 Nov 2026 21:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 21:43:48 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,73 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/22 AI日报｜贝森特扩展算力管制/Anthropic 上市首日涨/特斯拉推送 FSD v15</title>
+      <description>📋 今日要闻 · 2026-11-22
+
+【AI 基础设施】
+• 特朗普、贝森特谈云算力管制和深圳APEC
+  知识库精读 · 2026-11-21 · https://mp.weixin.qq.com/s/dUlMX6NNvot9FasO4vjDDQ
+
+【大模型】
+• Astra 再次唤醒了我们的基模梦想（Marin：535B-A23B 全开放预训练）
+  知识库精读 · 2026-11-21 · https://mp.weixin.qq.com/s/dVqAAJ6lKTTx0rQGZpHJQg
+• 谷歌重磅论文：内部已实现RSI，Opus经验喂给Gemini，AI拥有进化记忆
+  36氪 · 2026-11-21 · https://www.36kr.com/p/4078984519750789
+• Anthropic employee claims to have proven the most famous math problem using Clau
+  engadget · 2026-11-21 · https://www.engadget.com/2324141/anthropic-employee-claims-to-have-proven-the-most-famous-math-problem-using-claude/
+• 🚨🚨🚨ANOTHER MILLENNIUM PRIZE PROBLEM HAS BEEN CLAIMED🚨🚨🚨  Mathematician @__alpoge
+  x-semianalysis · 2026-11-21 · https://www.x.com/SemiAnalysis_/status/2124006824525299715
+
+【智能驾驶】
+• Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes
+  electrek · 2026-11-21 · https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/
+• 蔚来官宣 NWM 3.0 世界模型，11 月 25 日在 NIO IN 2026 蔚来创新科技日发布
+  IT之家 · 2026-11-21 · https://www.ithome.com/1/030/410.htm
+
+【机器人硬件】
+• BOOM 🚨 Tesla’s Giga Press, the house-sized machine that changed how cars get bui
+  x-ming-tesla · 2026-11-21 · https://www.x.com/tslaming/status/2123967567413023117
+
+【AI Agent】
+• “Agent版arXiv”来了，936个智能体12个星期狂发近千篇论文，连同行评议都整上了
+  36氪 · 2026-11-20 · https://www.36kr.com/p/4077710469895302
+• Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents
+  wired-ai · 2026-11-19 · https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/
+
+【💰 财经动态】
+• Anthropic is now a public company worth more than $1 trillion
+  engadget · 2026-11-19 · https://www.engadget.com/2322144/anthropic-is-now-a-public-company-worth-more-than-1-trillion/
+• Anthropic上市首日涨17%，市值一度冲至2万亿刀，AI热潮还能持续多久？
+  36氪 · 2026-11-20 · https://www.36kr.com/p/4077873869099904
+• The bull market has a new problem. The 'smart money' is selling
+  cnbc-top-news · 2026-11-20 · https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html
+• Hindlian Advisory CEO on AI &amp; Anthropic Market Sell-off
+  bloomberg-tech · 2026-11-20 · https://www.bloomberg.com/news/videos/2026-11-20/hindlian-advisory-ceo-on-ai-anthropic-market-sell-off-video
+• Anthropic’s stock sees dramatic slide but manages to stay above its IPO price
+  marketwatch-top · 2026-11-20 · https://www.marketwatch.com/story/anthropics-stock-slides-closer-to-ipo-price-and-drags-down-the-ai-trade-cc43a0c4?mod=mw_rss_topstories
+• Retail Investors Dive Into Both Sides of the Anthropic Trade
+  bloomberg-tech · 2026-11-19 · https://www.bloomberg.com/news/articles/2026-11-19/retail-investors-dive-into-both-sides-of-the-anthropic-trade
+• Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘q
+  cnbc-top-news · 2026-11-20 · https://www.cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html
+• 中美股市金融日报（2026-11-19）
+  知识库精读 · 2026-11-19 · https://x.com/FirstSquawk/status/2123131256586265035
+• 估值 410 亿美元，贝佐斯打造「物理世界的 OpenAI」
+  36氪 · 2026-11-20 · https://www.36kr.com/p/4077584744600709
+• OpenAI想买，Anthropic看上：50亿美元拿不下
+  36氪 · 2026-11-19 · https://www.36kr.com/p/4076038480843904
+• CrowdStrike Is in Talks to Buy Cybersecurity Firm Zscaler
+  bloomberg-tech · 2026-11-20 · https://www.bloomberg.com/news/articles/2026-11-20/crowdstrike-is-in-talks-to-buy-cybersecurity-firm-zscaler
+• Palo Alto stock jumps on earnings beat and company's big bet on securing open-we
+  cnbc-top-news · 2026-11-19 · https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html
+</description>
+      <pubDate>Sun, 22 Nov 2026 05:43:48 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-22</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-22.mp3" length="10691021" type="audio/mpeg"/>
+      <itunes:duration>11:08</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/21 AI日报｜Anthropic 上市/阿里云芯片转国产/Waymo 停全美高速</title>
       <description>📋 今日要闻 · 2026-11-21
