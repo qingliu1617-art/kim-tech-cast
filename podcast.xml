@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sat, 21 Nov 2026 21:43:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 13:51:41 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -19,11 +19,37 @@
       <itunes:name>Kim</itunes:name>
       <itunes:email>qingliu1617@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/brand.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>特别篇：打造真正懂你的AI</title>
+      <description>YouTube 长访谈中文精华改编。
+
+原始标题: What It Takes to Build an AI That Actually Knows You
+频道: a16z
+原视频时间: 2026-11-18
+嘉宾: Ken
+主题: 打造真正懂你的AI
+
+核心观点:
+• 它不是"更聪明的聊天机器人",而是你的"第二自我"
+• 你的电脑早就知道你的一切,只是没人去用
+• Alfred 管家模型——"知道你是蝙蝠侠,但不声张"
+• "第二"是唯一且稳定的信任层,其他代理各司其职
+• 数据与结论分离,机密计算才是硬安全 ️
+• 全天候上下文很贵,但价格正在崩塌
+
+原视频: https://www.youtube.com/watch?v=kBJe4H_WobA</description>
+      <pubDate>Sun, 22 Nov 2026 13:51:41 +0000</pubDate>
+      <guid isPermaLink="false">youtube-special-kBJe4H_WobA</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/youtube-2026-11-22-kBJe4H_WobA.mp3?v=202611222151" length="14272931" type="audio/mpeg"/>
+      <itunes:duration>14:52</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/youtube-2026-11-22-kBJe4H_WobA.jpg?v=202611222151"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/22 AI日报｜贝森特扩展算力管制/Anthropic 上市首日涨/特斯拉推送 FSD v15</title>
       <description>📋 今日要闻 · 2026-11-22

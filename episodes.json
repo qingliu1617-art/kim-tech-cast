@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-22T21:51:41",
+    "guid": "youtube-special-kBJe4H_WobA",
+    "title": "特别篇：打造真正懂你的AI",
+    "description": "YouTube 长访谈中文精华改编。\n\n原始标题: What It Takes to Build an AI That Actually Knows You\n频道: a16z\n原视频时间: 2026-11-18\n嘉宾: Ken\n主题: 打造真正懂你的AI\n\n核心观点:\n• 它不是\"更聪明的聊天机器人\",而是你的\"第二自我\"\n• 你的电脑早就知道你的一切,只是没人去用\n• Alfred 管家模型——\"知道你是蝙蝠侠,但不声张\"\n• \"第二\"是唯一且稳定的信任层,其他代理各司其职\n• 数据与结论分离,机密计算才是硬安全 ️\n• 全天候上下文很贵,但价格正在崩塌\n\n原视频: https://www.youtube.com/watch?v=kBJe4H_WobA",
+    "pub_date": "Sun, 22 Nov 2026 13:51:41 +0000",
+    "audio_url": "https://qingliu1617-art.github.io/kim-tech-cast/audio/youtube-2026-11-22-kBJe4H_WobA.mp3?v=202611222151",
+    "audio_size": 14272931,
+    "audio_mime": "audio/mpeg",
+    "duration": "14:52",
+    "cover_url": "https://qingliu1617-art.github.io/kim-tech-cast/covers/youtube-2026-11-22-kBJe4H_WobA.jpg?v=202611222151"
+  },
+  {
     "date": "2026-11-22",
     "guid": "ai-daily-2026-11-22",
     "title": "11/22 AI日报｜贝森特扩展算力管制/Anthropic 上市首日涨/特斯拉推送 FSD v15",
