@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 13:51:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 21:49:28 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -19,11 +19,90 @@
       <itunes:name>Kim</itunes:name>
       <itunes:email>qingliu1617@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/brand.jpg"/>
+    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/23 AI日报｜三星存储产能被锁定/Claude 攻克黎曼猜想/小鹏汇天完成倾转试飞</title>
+      <description>📋 今日要闻 · 2026-11-23
+
+【AI 基础设施】
+• 曝三星未来三年大部分存储芯片产能已被锁定，有客户希望供货保障至 2031 年
+  IT之家 · 2026-11-21 · https://www.ithome.com/1/030/475.htm
+
+【大模型】
+• 菲尔兹奖得主梅纳德谈“AI 攻克黎曼猜想”：相信证明正确，但成果被人理解、才可能得到认可
+  IT之家 · 2026-11-22 · https://www.ithome.com/1/030/677.htm
+• 刚刚，Claude黎曼猜想证明通过验证！菲尔兹奖得主回应“数学研究不存在了？”
+  36氪 · 2026-11-22 · https://www.36kr.com/p/4080372197282948
+
+【具身智能模型】
+• Astra 6.2、Fable 5.2 与 Qwen4 Max 在 WetLabs 基准测试中的表现
+  知识库精读 · 2026-11-22 · https://www.mecka.ai/blog/wetlab-three-models
+
+【智能驾驶】
+• FSD v15 releasing to the first wave of customers today!!
+  x-ashok · 2026-11-21 · https://www.x.com/aelluswamy/status/2124224924512641512
+• V15 debuts the Tesla Reality View.   The same end-to-end driving model also rend
+  x-ashok · 2026-11-21 · https://www.x.com/aelluswamy/status/2124229978560835880
+• You can now enjoy Italy on FSD.
+  x-ashok · 2026-11-20 · https://www.x.com/aelluswamy/status/2123834247781970327
+• GOOD NEWS 🇮🇹 Italy has approved Tesla FSD (Supervised)—the first of the EU’s fiv
+  x-ming-tesla · 2026-11-20 · https://www.x.com/tslaming/status/2123730727049314491
+• Tesla's assisted driving system gets the green light for rollout in Italy
+  engadget · 2026-11-21 · https://www.engadget.com/2324122/teslas-assisted-driving-system-gets-the-green-light-for-rollout-in-italy/
+
+【AI 消费硬件与脑机】
+• 中国第一家！小鹏官宣
+  知识库精读 · 2026-11-22 · https://mp.weixin.qq.com/s/ahO0br8deEI9DpOlBIMcKQ
+• Neuralink 展示脑机接口新成果：瘫痪患者成功在《GTA 6》里自由驾驶、射击
+  IT之家 · 2026-11-22 · https://www.ithome.com/1/030/625.htm
+• Do you think someone who has lost both eyes could ever see again? 👁️  That's exa
+  x-ming-tesla · 2026-11-22 · https://www.x.com/tslaming/status/2124457877469585800
+• 洛图科技：2026 年第三季度中国智能眼镜市场均价 1542 元，同比下降 16.2%
+  IT之家 · 2026-11-22 · https://www.ithome.com/1/030/683.htm
+• 首次：天津大学脑机海河实验室实现人体超声脑机接口高时空分辨解码
+  IT之家 · 2026-11-22 · https://www.ithome.com/1/030/622.htm
+
+【AI Agent】
+• Apple’s AI Agent War, Early 2027 Product Plans and iPhone Duo Face Unlock Review
+  bloomberg-tech · 2026-11-22 · https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review
+• Apple may be developing its own AI agent that runs your Mac
+  techcrunch-ai · 2026-11-20 · https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/
+
+【股市动态】
+• S&amp;P 500 correction: Five forces behind the market sell-off
+  cnbc-top-news · 2026-11-21 · https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html
+
+【💰 财经动态】
+• 2万亿造富，25位华人员工接住Anthropic泼天富贵
+  36氪 · 2026-11-22 · https://www.36kr.com/p/4079379879252868
+• 「收手吧，人类大于利润！」现场直击AnthropicIPO，大量人群抗议「停止科技寡头」
+  36氪 · 2026-11-20 · https://www.36kr.com/p/4077881070687104
+• Anthropic shares fall after blockbuster opening as wider tech sell-off continues
+  bbc-tech · 2026-11-20 · https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&amp;at_campaign=rss
+• Why Anthropic's blockbuster IPO couldn't escape the stock market correction
+  cnbc-top-news · 2026-11-21 · https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html
+• Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 finan
+  cnbc-top-news · 2026-11-20 · https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html
+• Nvidia’s stock heads for a stretch of weekly losses not seen since 2008
+  marketwatch-top · 2026-11-20 · https://www.marketwatch.com/story/nvidias-stock-heads-for-a-stretch-of-weekly-losses-unseen-since-2008-91aba9a6?mod=mw_rss_topstories
+• $NVDA drops over -12%+, from a new report that the SEC is probing potential acco
+  x-serenity · 2026-11-20 · https://www.x.com/aleabitoreddit/status/2123878986686333308
+• Oracle：已确保履行与 OpenAI 合同全部所需资金
+  IT之家 · 2026-11-22 · https://www.ithome.com/1/030/715.htm
+• Employees at Eric Trump-backed robot startup lose health benefits as company's c
+  cnbc-top-news · 2026-11-22 · https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html
+</description>
+      <pubDate>Mon, 23 Nov 2026 05:49:28 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-23</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-23.mp3" length="13587060" type="audio/mpeg"/>
+      <itunes:duration>14:09</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>特别篇：打造真正懂你的AI</title>
       <description>YouTube 长访谈中文精华改编。
