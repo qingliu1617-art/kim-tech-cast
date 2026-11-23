@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 21:49:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 21:43:27 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,83 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/24 AI日报｜英伟达恢复黄仁勋职务/Claude 自行合并代码/小鹏推城市数字分身</title>
+      <description>📋 今日要闻 · 2026-11-24
+
+【AI 基础设施】
+• 英伟达恢复黄仁勋 CEO 职务，马斯克称“错误已更正”
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/218.htm
+• Nvidia reverses course and brings Jensen Huang back as CEO
+  techcrunch-ai · 2026-11-23 · https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/
+
+【大模型】
+• 写在黎曼猜想被证明之后
+  36氪 · 2026-11-23 · https://www.36kr.com/p/4082133433390211
+• x.com/Zai_org/status/2124811…
+  x-semianalysis · 2026-11-23 · https://www.x.com/SemiAnalysis_/status/2124856243562987756
+
+【智能驾驶】
+• Tesla FSD v15 is AI4’s last shot as Musk reveals how little compute is left
+  electrek · 2026-11-23 · https://electrek.co/2026/11/23/tesla-fsd-v15-ai4-last-shot-compute-limit/
+• RT by @aelluswamy: v15 is 25x safer than v14 across the fleet.  That’s hard to n
+  x-ashok · 2026-11-21 · https://www.x.com/pduan/status/2124265867336966182
+• Produced end-to-end, pixels-in-pixels-out
+  x-ashok · 2026-11-22 · https://www.x.com/aelluswamy/status/2124315882021433716
+• 小鹏图灵世界模型 X-World 完成重要升级，推出构建虚拟城市能力等
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/212.htm
+
+【AI 消费硬件与脑机】
+• 手机只是开始：华为星芒刘赫确认 OSTA 品牌将推全场景产品，消息称小平板已安排
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/228.htm
+• 联想推出来酷外骨骼机器人行者 ONE 穿戴式助行设备，6999 元
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/160.htm
+• Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription
+  theverge · 2026-11-23 · https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording
+• Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI
+  arstechnica · 2026-11-23 · https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/
+• Nvidia Is Powering Brain-Computer Interfaces Now
+  wired-ai · 2026-11-23 · https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/
+
+【AI Agent】
+• Claude AI can review pull requests and ship fixes on its own now
+  theverge · 2026-11-23 · https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests
+
+【股市动态】
+• Emerging Assets Rebound as Huang Comeback Revives Risk Appetite
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/articles/2026-11-23/emerging-market-stocks-set-to-erase-2026-gains-on-ai-selloff
+
+【💰 财经动态】
+• 英伟达董事会恢复黄仁勋总裁兼首席执行官职务，英伟达美股盘前涨幅最高达 30%
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/207.htm
+• Jensen Huang reinstated as Nvidia CEO, board chair
+  arstechnica · 2026-11-23 · https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/
+• 黄仁勋恢复 CEO 职务：英伟达美股开盘大涨 32%，市值增加超 1 万亿美元
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/217.htm
+• 英伟达盘前股价大涨 30%，此前董事会宣布恢复黄仁勋 CEO 职务
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/209.htm
+• Dario内部备忘录：AGI有两三成概率毁灭人类
+  36氪 · 2026-11-23 · https://www.36kr.com/p/4082035928650889
+• AI把全球市场都搞抽象了
+  36氪 · 2026-11-23 · https://www.36kr.com/p/4082264839607937
+• 网络安全大合并：CrowdStrike 宣布将以 439 亿美元全股票交易收购 Zscaler
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/188.htm
+• CrowdStrike to buy Zscaler in $44 billion deal as AI supercharges cyberattacks
+  cnbc-top-news · 2026-11-23 · https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html
+• Sierra doubles valuation to $30B within six months as demand for AI in CX takes 
+  techcrunch-ai · 2026-11-23 · https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/
+• Bret Taylor’s Sierra Finalizing an Over $1.75 Billion Round
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/articles/2026-11-23/bret-taylor-s-sierra-finalizing-more-than-1-75-billion-round
+• 英伟达接近收购扩散模型公司 Inception（据报，尚未官宣）
+  知识库精读 · 2026-11-20 · https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million
+</description>
+      <pubDate>Tue, 24 Nov 2026 05:43:27 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-24</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-24.mp3" length="11882204" type="audio/mpeg"/>
+      <itunes:duration>12:23</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/23 AI日报｜三星存储产能被锁定/Claude 攻克黎曼猜想/小鹏汇天完成倾转试飞</title>
       <description>📋 今日要闻 · 2026-11-23
