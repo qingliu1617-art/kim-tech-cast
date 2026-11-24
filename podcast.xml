@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 21:43:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 21:45:02 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,95 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/25 AI日报｜Claude 证明 P≠NP/黄仁勋恢复职务/小豆开启公测</title>
+      <description>📋 今日要闻 · 2026-11-25
+
+【AI 基础设施】
+• 黄仁勋重掌英伟达，亚洲供应链、AI 创企信心大振
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/820.htm
+• OpenAI爆改旗舰GPU，AMD直接送厂流片
+  36氪 · 2026-11-23 · https://www.36kr.com/p/4082036544361602
+
+【大模型】
+• 谷歌Gemini 4破解量子计算“天书”，核聚变进度条拉满了
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083605815044489
+• Claude证出「代数版P≠NP」，73000行Lean代码通过验证
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083150870664325
+• AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It
+  wired-ai · 2026-11-24 · https://www.wired.com/story/ai-solved-maths-most-famous-problem/
+• GPT-6 models demonstrate intrinsic protein-design capabilities
+  OpenAI Blog · 2026-11-24 · https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+
+【智能驾驶】
+• Nuro pulls safety drivers from Lucid Gravity Uber robotaxis in Bay Area
+  electrek · 2026-11-24 · https://electrek.co/2026/11/24/nuro-lucid-gravity-uber-robotaxi-driverless-testing-bay-area/
+• 小米汽车出海将按原定目标推进，预计明年 Q3 率先进入德国市场
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/869.htm
+• 2026 华为乾崑生态大会定档 11 月 26 日在广州国际车展举行
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/163.htm
+
+【机器人硬件】
+• 小鹏放出 IRON 人形机器人预热视频：可自主拿起书本、倒酒、充电
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/818.htm
+• Bonus独家｜小鹏机器人强化学习负责人陈杰已于10月底离职
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083682848827778
+• 东擎发布基于英特尔酷睿 Ultra X7 处理器 358H 的整合式物理 AI 开发平台
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/880.htm
+
+【AI 消费硬件与脑机】
+• 预售秒罄引爆盘面，AI眼镜站在量产与博弈的十字路口
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083576546826118
+• 华为 Mate X8 及全场景新品发布会一文汇总：轻薄、折叠“双响炮”，鸿蒙破亿“发钱”了
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/812.htm
+• 华为折叠机外屏伴随式 AI 新交互将至，Mate X8 升级 HarmonyOS 7.0.0.135 可用
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/886.htm
+• 首款四卡三待大折叠：华为 Mate X8 通信能力公开，支持星闪 E2.0、eSIM、北斗卫星消息等
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/883.htm
+
+【AI Agent】
+• 豆包有妹妹了，字节首款个人智能体开启公测，还能替我打电话
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083578123184773
+• 字节“小豆”开启公测，大厂Personal Agent之战正式打响
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083642845615751
+• 翻完11307次AI购物测试，我发现消费品牌的赚钱逻辑变了
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083655386917251
+• Amazon says hackers' AI agents found and exploited 0-day with little human input
+  arstechnica · 2026-11-24 · https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
+• Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving
+  wired-ai · 2026-11-24 · https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/
+
+【股市动态】
+• Always a fun time for markets: "Trump administration set to unveil new tariffs" 
+  x-serenity · 2026-11-24 · https://www.x.com/aleabitoreddit/status/2125289945367707945
+
+【💰 财经动态】
+• Nvidia Rehires Huang in Stunning Reversal After Trump Push
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/articles/2026-11-23/nvidia-reinstates-jensen-huang-as-ceo-with-government-input
+• Jensen Huang’s Return to Nvidia Is Welcomed by Markets, Trump: Big Take Podcast
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/articles/2026-11-23/jensen-huang-s-return-to-nvidia-is-welcomed-by-markets-trump-big-take-podcast
+• Nvidia Board Reinstated CEO Without Consulting Management
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/articles/2026-11-23/nvidia-s-about-face-on-huang-made-without-consulting-leadership
+• Jensen Huang scheduled to testify next week in Senate following reinstatement as
+  techcrunch-ai · 2026-11-23 · https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/
+• 英伟达股价盘前跌超 5%，黄仁勋回归带来的暴涨行情迅速熄火
+  IT之家 · 2026-11-24 · https://www.ithome.com/1/031/872.htm
+• Anthropic closes below $83 IPO price, but analysts are still largely positive
+  cnbc-top-news · 2026-11-24 · https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html
+• AI公司的控制权，不再写在股权里
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083401679738497
+• Marlowe Hits $1.15B Valuation With Bet Beyond Nvidia
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/videos/2026-11-23/marlowe-hits-1-15b-valuation-with-bet-beyond-nvidia-video
+• 摩尔线程：拟 5 亿元至 10 亿元回购公司股份，回购价格不超过 511 元 / 股
+  IT之家 · 2026-11-23 · https://www.ithome.com/1/031/165.htm
+</description>
+      <pubDate>Wed, 25 Nov 2026 05:45:02 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-25</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-25.mp3" length="17278057" type="audio/mpeg"/>
+      <itunes:duration>18:00</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/24 AI日报｜英伟达恢复黄仁勋职务/Claude 自行合并代码/小鹏推城市数字分身</title>
       <description>📋 今日要闻 · 2026-11-24
