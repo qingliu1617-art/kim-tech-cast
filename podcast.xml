@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 21:45:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 21:44:46 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,101 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/26 AI日报｜Megaspeed 遭美封禁/Claude 证明获核验/MAGI-2 登顶视频榜</title>
+      <description>📋 今日要闻 · 2026-11-26
+
+【AI 基础设施】
+• Commerce Department adds Megaspeed to trade blacklist
+  engadget · 2026-11-24 · https://www.engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist/
+• US Blacklists Megaspeed, Targeting a Key Player in Nvidia Crisis
+  bloomberg-tech · 2026-11-23 · https://www.bloomberg.com/news/articles/2026-11-23/us-to-blacklist-megaspeed-the-firm-at-center-of-nvidia-scandal
+• US to blacklist Asian AI firm Megaspeed after Nvidia scandal
+  bbc-tech · 2026-11-23 · https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&amp;at_campaign=rss
+• How Trump and Silicon Valley forced Nvidia to take Jensen Huang back
+  arstechnica · 2026-11-24 · https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/
+• Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scanda
+  techcrunch-ai · 2026-11-23 · https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/
+
+【大模型】
+• 黎曼猜想证明后，AI还会给数学研究带来哪些“惊喜”？
+  36氪 · 2026-11-25 · https://www.36kr.com/p/4084831473080192
+• 斯坦福博士零AI苦研黎曼猜想12年，公开8小时反遭AI挑错
+  36氪 · 2026-11-23 · https://www.36kr.com/p/4082281855193992
+• 视频模型黑马杀到全球第一，30秒长镜头一次生成，价格打到Seedance 1/10
+  36氪 · 2026-11-25 · https://www.36kr.com/p/4084870019197572
+
+【智能驾驶】
+• 特斯拉 FSD 欧盟审批会议推迟至 12 月 15 日举行
+  IT之家 · 2026-11-25 · https://www.ithome.com/1/032/466.htm
+• EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for Decembe
+  electrek · 2026-11-25 · https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/
+• EU postpones discussion to approve Tesla's self-driving tech
+  cnbc-top-news · 2026-11-25 · https://www.cnbc.com/2026/11/25/eu-postpones-discussion-to-approve-teslas-self-driving-tech.html
+• Waymo says recall prompted by 11 new incidents of robotaxis entering closed free
+  cnbc-top-news · 2026-11-24 · https://www.cnbc.com/2026/11/24/waymo-recall-prompted-by-robotaxis-entering-closed-freeway-lanes.html
+• 奕境曾清林：新能源汽车来到智能化下半场，四激光正是面向 L3、一步到位的智驾硬件方案
+  IT之家 · 2026-11-25 · https://www.ithome.com/1/032/533.htm
+
+【机器人硬件】
+• Tesla quietly sets up a company at German machine maker EMAG’s HQ
+  electrek · 2026-11-25 · https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/
+
+【AI 消费硬件与脑机】
+• Want to buy your kid an AI toy this Christmas? Not in New York
+  techcrunch-ai · 2026-11-25 · https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/
+• Nothing offers a full look at its AI earbuds and charging case
+  theverge · 2026-11-25 · https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal
+• Nothing's Ear (note) is a pair of earbuds with built-in AI notetaking
+  engadget · 2026-11-25 · https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/
+
+【AI Agent】
+• 800万对1000万，腾讯字节又在AI办公杠上了
+  36氪 · 2026-11-23 · https://www.36kr.com/p/4081886421718913
+• AI 办公入口之争：字节 20 亿元 vs 腾讯 5 亿美元
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083506567206788
+• Anthropic launches Claude Ship, letting AI agents review, fix, and approve code 
+  techcrunch-ai · 2026-11-23 · https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/
+• There’s now one way to connect your tools to Claude, teach it a new skill, or do
+  x-claude · 2026-11-23 · https://www.x.com/claudeai/status/2124970294523945328
+
+【股市动态】
+• Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals
+  cnbc-top-news · 2026-11-25 · https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html
+• We’re now in Extreme Fear territory at “9”.  Following &lt;25 territory, the S&amp;P 50
+  x-serenity · 2026-11-25 · https://www.x.com/aleabitoreddit/status/2125644909424357585
+
+【💰 财经动态】
+• Anthropic teeters at $1 trillion market cap. Why it may stabilize from here
+  cnbc-top-news · 2026-11-25 · https://www.cnbc.com/2026/11/25/anthropic-stock-ipo-analyst-outlook.html
+• Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade
+  cnbc-top-news · 2026-11-25 · https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html
+• Tesla (TSLA), SpaceX race for year-end merger deal before new Congress
+  electrek · 2026-11-24 · https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/
+• MERGER NEWS 🚨 FT reports that SpaceX and Tesla are hammering out an all-stock me
+  x-ming-tesla · 2026-11-24 · https://www.x.com/tslaming/status/2125178671145378094
+• Dell earnings beat on AI strength, company authorizes $25 billion buyback
+  cnbc-markets · 2026-11-24 · https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html
+• Dell Ups Annual Sales Forecast Again on Rising AI Server Demand
+  bloomberg-tech · 2026-11-24 · https://www.bloomberg.com/news/articles/2026-11-24/dell-ups-annual-sales-forecast-again-on-rising-ai-server-demand
+• Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell T
+  techcrunch-ai · 2026-11-23 · https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/
+• Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap
+  techcrunch-ai · 2026-11-24 · https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/
+• Amazon to acquire AI startup Decart's chip software, hire founders
+  cnbc-top-news · 2026-11-23 · https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html
+• $AAOI signs $2.2B LTA with hyperscaler customer.   - $1.5 billion of 800G transc
+  x-serenity · 2026-11-24 · https://www.x.com/aleabitoreddit/status/2125215193139663292
+• S&amp;P Says It May Downgrade Nvidia’s Ratings on Governance Worries
+  bloomberg-tech · 2026-11-25 · https://www.bloomberg.com/news/articles/2026-11-25/s-p-says-it-may-downgrade-nvidia-s-ratings-on-governance-worries
+</description>
+      <pubDate>Thu, 26 Nov 2026 05:44:46 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-26</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-26.mp3" length="14830906" type="audio/mpeg"/>
+      <itunes:duration>15:27</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/25 AI日报｜Claude 证明 P≠NP/黄仁勋恢复职务/小豆开启公测</title>
       <description>📋 今日要闻 · 2026-11-25
