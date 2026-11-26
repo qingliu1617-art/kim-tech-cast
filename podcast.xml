@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 21:44:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 21:44:38 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,85 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/27 AI日报｜英伟达停供四国/Claude 证明黎曼猜想/华为发布星驰</title>
+      <description>📋 今日要闻 · 2026-11-27
+
+【AI 基础设施】
+• Nvidia hits pause on chip shipments to Southeast Asia
+  techcrunch-ai · 2026-11-26 · https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+• ALERT🚨: Amazon’s Trainium3 UltraServer submission to our Agentic Inference Bench
+  x-semianalysis · 2026-11-26 · https://www.x.com/SemiAnalysis_/status/2126055957838848156
+• SK 海力士计划 4 至 5 年内量产 3D DRAM，首款产品采用 100 层堆叠
+  IT之家 · 2026-11-25 · https://www.ithome.com/1/032/496.htm
+
+【大模型】
+• AI证明黎曼猜想，为AI4S指明了什么方向？
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086423162333832
+• 黎曼猜想证明两天砍掉240万行，全球接力压缩，马斯克在线围观
+  36氪 · 2026-11-24 · https://www.36kr.com/p/4083605367761538
+• 从单点冲高到按需分工，11月大模型竞争的四个变化
+  36氪 · 2026-11-25 · https://www.36kr.com/p/4084981247841927
+
+【智能驾驶】
+• 靳玉志：华为乾崑总搭载 26 个品牌 62 款车型
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/070.htm
+• 华为星驰辅助驾驶发布：与乾崑智驾技术同源、资源共享，明年超 10 款车型量产上市
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/066.htm
+• 华为：乾崑智驾和星驰辅助驾驶二者在具体功能和体验方面会有所差异
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/124.htm
+• 中国汽车工业协会：今年前 3 个季度，搭载华为乾崑智驾 ADS 新车销量超 50 万台
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/115.htm
+• 首趟即可用：华为乾崑智驾车位到车位 3.0 功能官宣支持全国超 150 万园区
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/063.htm
+
+【机器人硬件】
+• Xpeng Says Its Humanoid Robot Will Cost the Same as an EV
+  bloomberg-tech · 2026-11-26 · https://www.bloomberg.com/news/articles/2026-11-26/xpeng-says-its-humanoid-robot-will-cost-the-same-as-an-ev
+• 具身智能，在最苦的工地上拿到结果了
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086034359511425
+
+【AI 消费硬件与脑机】
+• 马斯克脑机接口上市在即，关键临床试验获批，意念玩《GTA 6》已成真
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086411482229124
+• 让渐冻症患者“开口说话”，我国首例无线侵入式汉语脑机接口临床试验成功开展
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/101.htm
+• 禁售5年，最高罚10万元，AI玩具终于被盯上了
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086072103327367
+• New York state bans AI chatbot toys for kids
+  engadget · 2026-11-26 · https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/
+
+【AI Agent】
+• 瑞士发生五起 AI 智能体网络攻击，电力供水通信系统遭入侵
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/131.htm
+• 被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源
+  36氪 · 2026-11-25 · https://www.36kr.com/p/4084819336243589
+
+【股市动态】
+• Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish 
+  cnbc-top-news · 2026-11-26 · https://www.cnbc.com/2026/11/26/stock-markets-today-.html
+
+【💰 财经动态】
+• SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring
+  bloomberg-tech · 2026-11-26 · https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring
+• 11月25日，“全民公敌”达里奥发了篇小作文炮轰同行
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086113452255878
+• Anthropic’s Stock Sparks Divide Inside One Wall Street Firm
+  bloomberg-tech · 2026-11-25 · https://www.bloomberg.com/news/articles/2026-11-25/anthropic-s-stock-sparks-rare-divide-inside-one-wall-street-firm
+• Franklin Templeton's Araghi Sees AI Selloff as Market Reset
+  bloomberg-tech · 2026-11-25 · https://www.bloomberg.com/news/videos/2026-11-25/franklin-templeton-s-araghi-sees-ai-selloff-as-market-reset
+• $CRWV bankers are preparing a $4.5B loan sale, secured by GPUs for its $META con
+  x-serenity · 2026-11-25 · https://www.x.com/aleabitoreddit/status/2125715518154019298
+• JPMorgan Sees $450 Billion AI Debt Blitz in 2027 Before Plateau
+  bloomberg-tech · 2026-11-25 · https://www.bloomberg.com/news/articles/2026-11-25/jpmorgan-sees-450-billion-ai-debt-blitz-in-2027-before-plateau
+</description>
+      <pubDate>Fri, 27 Nov 2026 05:44:38 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-27</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-27.mp3" length="16194707" type="audio/mpeg"/>
+      <itunes:duration>16:52</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/26 AI日报｜Megaspeed 遭美封禁/Claude 证明获核验/MAGI-2 登顶视频榜</title>
       <description>📋 今日要闻 · 2026-11-26
