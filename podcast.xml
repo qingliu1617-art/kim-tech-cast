@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 21:44:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 21:43:29 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,69 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/28 AI日报｜华为 HBM 拟境内生产/Claude 协作物理论文/标普拟降英伟达评级</title>
+      <description>📋 今日要闻 · 2026-11-28
+
+【AI 基础设施】
+• Huawei Teases Next-Gen AI Memory Chip to Take On Samsung, Hynix
+  bloomberg-tech · 2026-11-26 · https://www.bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix
+
+【大模型】
+• AI发现物理学“大一统理论”？斯坦福学者联手GPT-6 Astra，提出量子引力新框架
+  36氪 · 2026-11-27 · https://www.36kr.com/p/4087817299573129
+• 已深度服务微信电商数百个业务流程，微信开源 WeMM-Ecom 多模态基础模型家族
+  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/649.htm
+
+【智能驾驶】
+• 千里科技印奇：智驾业务将聚焦两至三家头部车企，从车型定义阶段参与开发
+  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/753.htm
+• 未来汽车可以自己去换电池！华为乾崑智驾与宁德时代巧克力换电打通，智能补能解决方案发布
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/074.htm
+• 华为乾崑 × 奕境汽车 × 宁德时代：全球首款智能换电车型官宣落地奕境品牌
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/081.htm
+• 华为：从市场来看，对 L2 辅助驾驶的需求将长期存在
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/118.htm
+• 阿维塔 T09 旗舰 SUV 亮相华为乾崑生态大会，将于明日广州车展中国首秀
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/086.htm
+
+【机器人硬件】
+• 智元：精灵 G2 机器人在龙旗科技产线正式承担喇叭 BOX 安装任务并实现并线生产
+  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/744.htm
+
+【AI 消费硬件与脑机】
+• 因隐私问题，荷兰多个组织要求法院叫停 Meta 智能眼镜销售
+  IT之家 · 2026-11-26 · https://www.ithome.com/1/033/126.htm
+
+【AI Agent】
+• 大神Karpathy又整活，Claude 7小时把真实美国搬进《文明》
+  36氪 · 2026-11-27 · https://www.36kr.com/p/4087901307353735
+• Claude开始抢苹果的生意了
+  36氪 · 2026-11-27 · https://www.36kr.com/p/4087846437705350
+• AI shopping agents are having a moment, but Amazon and a growing number of sites
+  cnbc-top-news · 2026-11-27 · https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html
+• Amazon and Meta reportedly in talks to lift blockade on AI agent Muse
+  techcrunch-ai · 2026-11-25 · https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/
+
+【💰 财经动态】
+• AI Data-Center Developer LIAN Picks London for $500 Million IPO
+  bloomberg-tech · 2026-11-27 · https://www.bloomberg.com/news/articles/2026-11-27/ai-data-center-developer-lian-picks-london-for-500-million-ipo
+• S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks
+  techcrunch-ai · 2026-11-25 · https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/
+• S&amp;P warns Nvidia credit rating could be cut over 'rising' management and governa
+  cnbc-top-news · 2026-11-26 · https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html
+• Intel faced a choice: Give Trump 10% or face the consequences
+  arstechnica · 2026-11-27 · https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/
+• SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry
+  bloomberg-tech · 2026-11-27 · https://www.bloomberg.com/news/videos/2026-11-27/the-pulse-11-27-2026-video
+</description>
+      <pubDate>Sat, 28 Nov 2026 05:43:29 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-28</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-28.mp3" length="11980843" type="audio/mpeg"/>
+      <itunes:duration>12:29</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/27 AI日报｜英伟达停供四国/Claude 证明黎曼猜想/华为发布星驰</title>
       <description>📋 今日要闻 · 2026-11-27
