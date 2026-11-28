@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 21:43:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:41:38 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,69 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>11/29 AI日报｜三星开发500层NAND/荷兰抵制ASML限售/OpenAI反诉苹果</title>
+      <description>📋 今日要闻 · 2026-11-29
+
+【AI 基础设施】
+• 消息称三星开发出全球首款 500 层以上 NAND 闪存：单芯片容量提升 50%，理论单位成本降三成
+  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/737.htm
+• Restricted NVIDIA chips were installed at a Chinese data center linked to Alice 
+  engadget · 2026-11-27 · https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/
+• Netherlands to Fight Rollout of Proposed US Curbs on ASML
+  bloomberg-tech · 2026-11-26 · https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml
+
+【大模型】
+• 奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了
+  36氪 · 2026-11-28 · https://www.36kr.com/p/4088907395070594
+• OpenAI counter-sues Apple over alleged theft of trade secrets
+  bbc-tech · 2026-11-28 · https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss
+• OpenAI Says Apple Pressured Suppliers to Shun Its Devices
+  bloomberg-tech · 2026-11-27 · https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices
+
+【具身智能模型】
+• 首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布
+  IT之家 · 2026-11-28 · https://www.ithome.com/1/033/980.htm
+
+【智能驾驶】
+• 上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型
+  IT之家 · 2026-11-28 · https://www.ithome.com/1/034/016.htm
+• 本田在中国首款搭载高阶智驾辅助系统车型，全新一代混动冠道官宣搭载 Momenta R7
+  IT之家 · 2026-11-28 · https://www.ithome.com/1/033/981.htm
+• Xiaomi has launched World Model 2.0, an AI that generates driving video, and its
+  x-ming-tesla · 2026-11-28 · https://www.x.com/tslaming/status/2126644408514716053
+
+【AI 消费硬件与脑机】
+• 浙江大学团队用脑机接口治疗难治性抑郁症，在重大精神疾病精准治疗赛道实现突破
+  IT之家 · 2026-11-28 · https://www.ithome.com/1/034/010.htm
+
+【AI Agent】
+• Claude Code 灵魂人物，开始反思 Vibe Coding 的未来了
+  36氪 · 2026-11-27 · https://www.36kr.com/p/4087449994181000
+• 谷歌开始给AI写命令行
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086346072517257
+
+【股市动态】
+• The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market n
+  cnbc-top-news · 2026-11-27 · https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html
+
+【💰 财经动态】
+• AI收入涨起来了，为什么大厂利润反而更紧张？
+  36氪 · 2026-11-27 · https://www.36kr.com/p/4087629686445953
+• 美团王兴：与微信小微合作按计划推进，预计明年 AI 资本开支将低于今年
+  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/748.htm
+• Neocloud的好日子到头了？
+  36氪 · 2026-11-26 · https://www.36kr.com/p/4086486991022473
+• 水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发
+  36氪 · 2026-11-28 · https://www.36kr.com/p/4081887385817988
+</description>
+      <pubDate>Sun, 29 Nov 2026 05:41:38 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-11-29</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-29.mp3" length="15170289" type="audio/mpeg"/>
+      <itunes:duration>15:48</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>11/28 AI日报｜华为 HBM 拟境内生产/Claude 协作物理论文/标普拟降英伟达评级</title>
       <description>📋 今日要闻 · 2026-11-28

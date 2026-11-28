@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-29",
+    "guid": "ai-daily-2026-11-29",
+    "title": "11/29 AI日报｜三星开发500层NAND/荷兰抵制ASML限售/OpenAI反诉苹果",
+    "description": "📋 今日要闻 · 2026-11-29\n\n【AI 基础设施】\n• 消息称三星开发出全球首款 500 层以上 NAND 闪存：单芯片容量提升 50%，理论单位成本降三成\n  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/737.htm\n• Restricted NVIDIA chips were installed at a Chinese data center linked to Alice \n  engadget · 2026-11-27 · https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/\n• Netherlands to Fight Rollout of Proposed US Curbs on ASML\n  bloomberg-tech · 2026-11-26 · https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml\n\n【大模型】\n• 奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了\n  36氪 · 2026-11-28 · https://www.36kr.com/p/4088907395070594\n• OpenAI counter-sues Apple over alleged theft of trade secrets\n  bbc-tech · 2026-11-28 · https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss\n• OpenAI Says Apple Pressured Suppliers to Shun Its Devices\n  bloomberg-tech · 2026-11-27 · https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices\n\n【具身智能模型】\n• 首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布\n  IT之家 · 2026-11-28 · https://www.ithome.com/1/033/980.htm\n\n【智能驾驶】\n• 上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型\n  IT之家 · 2026-11-28 · https://www.ithome.com/1/034/016.htm\n• 本田在中国首款搭载高阶智驾辅助系统车型，全新一代混动冠道官宣搭载 Momenta R7\n  IT之家 · 2026-11-28 · https://www.ithome.com/1/033/981.htm\n• Xiaomi has launched World Model 2.0, an AI that generates driving video, and its\n  x-ming-tesla · 2026-11-28 · https://www.x.com/tslaming/status/2126644408514716053\n\n【AI 消费硬件与脑机】\n• 浙江大学团队用脑机接口治疗难治性抑郁症，在重大精神疾病精准治疗赛道实现突破\n  IT之家 · 2026-11-28 · https://www.ithome.com/1/034/010.htm\n\n【AI Agent】\n• Claude Code 灵魂人物，开始反思 Vibe Coding 的未来了\n  36氪 · 2026-11-27 · https://www.36kr.com/p/4087449994181000\n• 谷歌开始给AI写命令行\n  36氪 · 2026-11-26 · https://www.36kr.com/p/4086346072517257\n\n【股市动态】\n• The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market n\n  cnbc-top-news · 2026-11-27 · https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html\n\n【💰 财经动态】\n• AI收入涨起来了，为什么大厂利润反而更紧张？\n  36氪 · 2026-11-27 · https://www.36kr.com/p/4087629686445953\n• 美团王兴：与微信小微合作按计划推进，预计明年 AI 资本开支将低于今年\n  IT之家 · 2026-11-27 · https://www.ithome.com/1/033/748.htm\n• Neocloud的好日子到头了？\n  36氪 · 2026-11-26 · https://www.36kr.com/p/4086486991022473\n• 水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发\n  36氪 · 2026-11-28 · https://www.36kr.com/p/4081887385817988\n",
+    "pub_date": "Sun, 29 Nov 2026 05:41:38 +0800",
+    "audio_url": "https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-11-29.mp3",
+    "audio_size": 15170289,
+    "audio_mime": "audio/mpeg",
+    "duration": "15:48",
+    "cover_url": "https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"
+  },
+  {
     "date": "2026-11-28",
     "guid": "ai-daily-2026-11-28",
     "title": "11/28 AI日报｜华为 HBM 拟境内生产/Claude 协作物理论文/标普拟降英伟达评级",
