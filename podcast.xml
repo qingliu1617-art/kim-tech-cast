@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 21:43:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:46:18 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,89 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/02 AI日报｜AWS 推出/NEVO 量产/NVIDIA 整合</title>
+      <description>📋 今日要闻 · 2026-12-02
+
+【AI 基础设施】
+• NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing
+  NVIDIA Blog · 2026-12-01 · https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
+• 英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/371.htm
+• Huang defends China chip strategy, denies national security violations
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+• 国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/314.htm
+• AWS CEO Garman on Amazon Ergo, Faster AI Chip and Outages
+  bloomberg-tech · 2026-12-01 · https://www.bloomberg.com/news/videos/2026-12-01/aws-ceo-garman-on-amazon-ergo-faster-ai-chip-outages-video
+
+【大模型】
+• 国模认领匿名HungerG，万亿参数内AA榜全球第一，Token用量爆砍53%
+  36氪 · 2026-12-01 · https://www.36kr.com/p/4093444399448840
+• Amazon releases open-weight AI model as potential China crackdown looms
+  cnbc-top-news · 2026-12-01 · https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html
+• 价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s
+  IT之家 · 2026-11-30 · https://www.ithome.com/1/034/656.htm
+
+【具身智能模型】
+• 梁文锋开始招聘具身
+  36氪 · 2026-12-01 · https://www.36kr.com/p/4093450943382281
+• 梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/296.htm
+
+【智能驾驶】
+• 长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/374.htm
+
+【机器人硬件】
+• From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA
+  NVIDIA Blog · 2026-12-01 · https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/
+• China’s new export rules may block US access to robotics hardware
+  arstechnica · 2026-11-30 · https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/
+• There’s a lot of open-source robotics data all of a sudden
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/
+
+【AI 消费硬件与脑机】
+• NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Model
+  NVIDIA Blog · 2026-12-01 · https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/
+• Meta’s Muse Charm is officially on sale
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/
+• 梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/348.htm
+• Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles
+  engadget · 2026-12-01 · https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/
+• 华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/336.htm
+
+【AI Agent】
+• Google Search may become the world’s first mainstream AI agent in 2027
+  zdnet · 2026-11-30 · https://www.zdnet.com/innovation/google-search-to-become-ai-agent/
+• 领了工牌的Agent是最难管的员工
+  36氪 · 2026-12-01 · https://www.36kr.com/p/4093367284962946
+• OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+
+【💰 财经动态】
+• Amazon turns to a dot-com-era financing move to fund its AI push
+  marketwatch-top · 2026-12-01 · https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories
+• OceanBase 首轮融资将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司
+  IT之家 · 2026-12-01 · https://www.ithome.com/1/035/320.htm
+• AI rollup startup Aries Global lands $500M in nondilutive funding from General C
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/
+• India leads Soket’s $27M round after VCs balked at its AI model ambitions
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/
+• Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M 
+  techcrunch-ai · 2026-12-01 · https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+• Marvell Gives Sales Forecast That Fails to Hit High Expectations
+  bloomberg-tech · 2026-12-01 · https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations
+</description>
+      <pubDate>Wed, 02 Dec 2026 05:46:18 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-02</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-02.mp3" length="17054031" type="audio/mpeg"/>
+      <itunes:duration>17:46</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/01 AI日报｜马斯克成英伟达最大客户/谷歌连发四款 Gemini/腿式机器人被出口管制</title>
       <description>📋 今日要闻 · 2026-12-01
