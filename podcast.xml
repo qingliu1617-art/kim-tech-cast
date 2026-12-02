@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 21:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:45:46 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,87 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/03 AI日报｜英伟达面临合规审查/亚马逊开源 Ergo/谷歌语音模型提速</title>
+      <description>📋 今日要闻 · 2026-12-03
+
+【AI 基础设施】
+• Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admit
+  cnbc-top-news · 2026-12-02 · https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html
+• It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splas
+  cnbc-top-news · 2026-12-01 · https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html
+• 马斯克宣布 SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电
+  IT之家 · 2026-12-02 · https://www.ithome.com/1/035/982.htm
+• Amazon to Deploy Faster AI Chip That Competes With Cerebras
+  bloomberg-tech · 2026-12-01 · https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras
+
+【大模型】
+• Introducing Gemini 4 Live and Gemini 4 Live Translate
+  google-blog · 2026-12-02 · https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+• 谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音
+  IT之家 · 2026-12-02 · https://www.ithome.com/1/036/051.htm
+• Google says its new Gemini 4 voice model is faster — and can speak before you do
+  theverge · 2026-12-02 · https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+• 亚马逊憋了四个月，突然放大招
+  36氪 · 2026-12-02 · https://www.36kr.com/p/4094697333282692
+• OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours
+  engadget · 2026-12-02 · https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/
+
+【具身智能模型】
+• NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines
+  NVIDIA Blog · 2026-12-02 · https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/
+
+【智能驾驶】
+• Motional goes driverless in Las Vegas
+  techcrunch-ai · 2026-12-02 · https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/
+• You can now hail a robotaxi through Uber in Las Vegas
+  arstechnica · 2026-12-02 · https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/
+• FSD NEWS 🇪🇺 Tesla Assisted Driving in Europe is jumping straight from v14.2.2.7 
+  x-ming-tesla · 2026-12-02 · https://www.x.com/tslaming/status/2128124526173065304
+• With a far greater than human safety record!
+  x-ashok · 2026-12-02 · https://www.x.com/aelluswamy/status/2128219601066701168
+
+【机器人硬件】
+• 我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等
+  IT之家 · 2026-12-02 · https://www.ithome.com/1/036/037.htm
+• 潜龙出渊：中国企业开启AI大航海时代
+  36氪 · 2026-12-01 · https://www.36kr.com/p/4093182783701513
+
+【AI 消费硬件与脑机】
+• Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race
+  wired-ai · 2026-12-01 · https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/
+• AI PC曾经超前？未来恐怕也没它的位置
+  36氪 · 2026-12-02 · https://www.36kr.com/p/4094990915928578
+
+【AI Agent】
+• Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体
+  IT之家 · 2026-12-02 · https://www.ithome.com/1/036/008.htm
+• OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口
+  IT之家 · 2026-12-02 · https://www.ithome.com/1/036/035.htm
+• OpenAI rolls out Dots agent to ChatGPT Plus
+  techcrunch-ai · 2026-12-02 · https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+• OpenAI brings its Dots personal agents to users of its $20 per month Plus tier
+  engadget · 2026-12-02 · https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/
+
+【💰 财经动态】
+• 迈威尔科技 Marvell (MRVL) FY2027 Q3 财报中文总结
+  知识库精读 · 2026-12-02 · https://xcn43uxn9onn.feishu.cn/wiki/P3RiwrOkXixzUNkf47yciG02nEe
+• Anthropic上市那天，OpenAI的融资故事开始失效了
+  36氪 · 2026-12-01 · https://www.36kr.com/p/4093501823009540
+• Databricks in Talks for $232 Billion Value With New Funding
+  bloomberg-tech · 2026-12-02 · https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding
+• Salesforce Gives Outlook That Misses Estimates, Fueling Malaise
+  bloomberg-tech · 2026-12-02 · https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise
+• Salesforce stock sinks 10% on weak earnings and revenue forecast
+  cnbc-top-news · 2026-12-02 · https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html
+</description>
+      <pubDate>Thu, 03 Dec 2026 05:45:46 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-03</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-03.mp3" length="15353773" type="audio/mpeg"/>
+      <itunes:duration>16:00</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/02 AI日报｜AWS 推出/NEVO 量产/NVIDIA 整合</title>
       <description>📋 今日要闻 · 2026-12-02
