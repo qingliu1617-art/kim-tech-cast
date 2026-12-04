@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 21:44:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:48:21 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,91 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/05 AI日报｜腾讯算力预算转国内/亚马逊自研芯片外售/特斯拉辅助驾驶开售</title>
+      <description>📋 今日要闻 · 2026-12-05
+
+【AI 基础设施】
+• 中国AI产业，正在重新分钱
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097703509219201
+• 黄仁勋现身GTC时，阿莫迪的“扫黄联盟”又出狠招
+  36氪 · 2026-12-03 · https://www.36kr.com/p/4095970018755333
+
+【大模型】
+• Welcome Qwen 4: Cutting-edge intelligence on-device
+  Hugging Face · 2026-12-04 · https://huggingface.co/blog/qwen4
+• 谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/259.htm
+
+【具身智能模型】
+• 五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097828190143488
+• Ash: a leading Physical AI model built for the edge
+  Hugging Face · 2026-12-04 · https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+
+【智能驾驶】
+• Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14
+  electrek · 2026-12-04 · https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/
+• “特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/241.htm
+• Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip
+  electrek · 2026-12-04 · https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/
+• Musk promises Tesla HW3 owners a discount, not the self-driving they paid for
+  electrek · 2026-12-03 · https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/
+• 马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/263.htm
+
+【机器人硬件】
+• 逐际动力张巍：今天市面上的人形，都不是未来规模化应用的机器人
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097703517422600
+• AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/311.htm
+• Robot dogs and drones win DARPA's disaster triage challenge
+  arstechnica · 2026-12-04 · https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
+
+【AI 消费硬件与脑机】
+• Power On: CTO Andrew Bosworth on Meta’s Muse AI-Driven Platform
+  bloomberg-tech · 2026-12-04 · https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform
+• 安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/267.htm
+• AI Kids Toys Are Close to Extinction This Christmas
+  wired-ai · 2026-12-04 · https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/
+• Amazon tightens safety rules after AI toys teach kids about knives and sex
+  arstechnica · 2026-12-03 · https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/
+
+【AI Agent】
+• 奥特曼马斯克握手言和，Grok Build重获全系GPT-6
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097398517941506
+• Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes
+  bloomberg-tech · 2026-12-04 · https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes
+• Claude开始克隆大脑了：三夜造出「数字鼠」，黑客帝国既视感
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097348985668867
+• 字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/209.htm
+
+【💰 财经动态】
+• OpenAI的IPO前夜，“剧本变了”
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097722330088710
+• 警惕OpenAI，成为AI产业下一个“大雷”
+  36氪 · 2026-12-03 · https://www.36kr.com/p/4096443947648002
+• NYC’s One-Day $60 Million Anthropic Haul Shows AI Revenue Boost
+  bloomberg-tech · 2026-12-03 · https://www.bloomberg.com/news/articles/2026-12-03/nyc-s-one-day-60-million-anthropic-haul-shows-ai-revenue-boost
+• IPO暴富之后，ANT员工居然不花钱？
+  36氪 · 2026-12-02 · https://www.36kr.com/p/4094983536793472
+• TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech
+  cnbc-top-news · 2026-12-04 · https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html
+• SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局
+  IT之家 · 2026-12-04 · https://www.ithome.com/1/037/280.htm
+• AI算力开始向光转移
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097811235161344
+</description>
+      <pubDate>Sat, 05 Dec 2026 05:48:21 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-05</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-05.mp3" length="17470318" type="audio/mpeg"/>
+      <itunes:duration>18:12</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/04 AI日报｜Meta 租第三方算力/MiniMax 发布 M4/小马智行获长沙牌照</title>
       <description>📋 今日要闻 · 2026-12-04
