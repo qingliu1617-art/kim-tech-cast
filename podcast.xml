@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 21:48:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:45:23 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,91 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/06 AI日报｜台积电追加千亿投资/英特尔超大封装量产/OpenAI 更新数学仓库</title>
+      <description>📋 今日要闻 · 2026-12-06
+
+【AI 基础设施】
+• 屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了
+  36氪 · 2026-12-05 · https://www.36kr.com/p/4098646793979145
+• 特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/499.htm
+• 业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/539.htm
+
+【大模型】
+• 刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了
+  36氪 · 2026-12-05 · https://www.36kr.com/p/4099053133497600
+• OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/501.htm
+• Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！
+  36氪 · 2026-12-05 · https://www.36kr.com/p/4098562168521729
+• OpenAI与马斯克官宣复合！从放话断供到上架最强GPT，只用了96天
+  36氪 · 2026-12-05 · https://www.36kr.com/p/4098562313454597
+• OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi
+  techcrunch-ai · 2026-12-05 · https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+
+【具身智能模型】
+• How to train your robot, with Odyssey CEO Oliver Cameron
+  theverge · 2026-12-05 · https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+
+【智能驾驶】
+• 小鹏飞行汽车布局东南亚
+  知识库精读 · 2026-12-05 · https://mp.weixin.qq.com/s/9-tPjoiQ2tM-GNEpGx7uEA
+• 广汽埃安隔空喊话特斯拉比拼辅助驾驶：马斯克称“智驾纽北 2.0”很酷，埃安 N60 曾实现智驾纽北零接管
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/547.htm
+
+【机器人硬件】
+• 机器人总卡在“动手”这一关，仿生设计能破局吗？
+  36氪 · 2026-12-05 · https://www.36kr.com/p/4098604342854921
+
+【AI 消费硬件与脑机】
+• 国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/521.htm
+• Power On: Meta’s Design Chief on the New Muse Charm
+  bloomberg-tech · 2026-12-04 · https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm
+• 华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/557.htm
+
+【AI Agent】
+• AI 已经能「开盒」所有人
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097782067102721
+
+【💰 财经动态】
+• TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+  techcrunch-ai · 2026-12-04 · https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+• TSMC breaks ground on fifth Arizona chipmaking plant
+  theverge · 2026-12-04 · https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+• TSMC beat the top of its guidance with $46.7B and raised 2026 growth to around 4
+  x-semianalysis · 2026-12-05 · https://www.x.com/SemiAnalysis_/status/2129304972311294005
+• In 3Q26 Foundry revenue increased 36% y/y to $63B, but wafer shipments only incr
+  x-semianalysis · 2026-12-05 · https://www.x.com/SemiAnalysis_/status/2129304966862864694
+• TSMC was able to capture 81% of incremental Foundry revenue in 3Q26 and retains 
+  x-semianalysis · 2026-12-05 · https://www.x.com/SemiAnalysis_/status/2129304968922280242
+• OpenAI被困在增长里
+  36氪 · 2026-12-05 · https://www.36kr.com/p/4098980176074629
+• OpenAI’s annualized revenue reportedly hovers at $50B
+  techcrunch-ai · 2026-12-05 · https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+• OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO
+  bloomberg-tech · 2026-12-04 · https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo
+• OpenAI tells employees it must ‘lean into the pressures’ of being public company
+  cnbc-top-news · 2026-12-04 · https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html
+• 豪威集团拟 84.29 亿元收购镭芯光电，上交所火速问询估值与资金安排
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/498.htm
+• 试水C端、深挖B端，LibTV能做成AI版剪映吗？
+  36氪 · 2026-12-04 · https://www.36kr.com/p/4097702802670856
+• Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances
+  bloomberg-tech · 2026-12-03 · https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances
+• 消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷
+  IT之家 · 2026-12-05 · https://www.ithome.com/1/037/537.htm
+</description>
+      <pubDate>Sun, 06 Dec 2026 05:45:23 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-06</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-06.mp3" length="16067230" type="audio/mpeg"/>
+      <itunes:duration>16:44</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/05 AI日报｜腾讯算力预算转国内/亚马逊自研芯片外售/特斯拉辅助驾驶开售</title>
       <description>📋 今日要闻 · 2026-12-05
