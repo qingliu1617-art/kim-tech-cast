@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 21:45:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:38:58 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,77 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/07 AI日报｜MTT 交付/Rapidus 量产/OpenAI 发布</title>
+      <description>📋 今日要闻 · 2026-12-07
+
+【AI 基础设施】
+• 交付 2 万卡、集群点亮用于大模型训练！摩尔线程商业化迈上新台阶
+  知识库精读 · 2026-12-06 · https://mp.weixin.qq.com/s/y8gCvjBEasjlNw-1u-GvEg
+• CUDA 推理上的护城河已不复存在？
+  知识库精读 · 2026-12-06 · https://mp.weixin.qq.com/s/hdJFzyS3qGTVjDVRAjsvnQ
+• 从台积电手中抢单的最好时机，来了？
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4100150306718728
+• 美国纽约州 High NA EUV 光刻中心正式启动研发活动
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/774.htm
+• 马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/720.htm
+
+【大模型】
+• Joint statement from Anthropic and OpenAI on recent advances in cryptography htt
+  x-anthropic · 2026-12-05 · https://www.x.com/AnthropicAI/status/2129264898932899987
+• OA联手，挡得住AI这只“灰犀牛”吗？
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4100317670741894
+• 28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4100198635734275
+• 谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4099030874768647
+
+【智能驾驶】
+• 小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/713.htm
+• 2027 款岚图泰山 12 月 8 日上市：华为乾崑智驾 + 鸿蒙座舱，预售 43.99 万元
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/769.htm
+• E-quipment highlight: Einride reveals Level 4 autonomous snow tank
+  electrek · 2026-12-06 · https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/
+
+【机器人硬件】
+• 小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/777.htm
+
+【AI 消费硬件与脑机】
+• 苹果AI新功能引争议，连现实中的聊天，都能被手表记录了
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4100321946408837
+
+【AI Agent】
+• 古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/793.htm
+• Apple could build an App Store for AI agents
+  theverge · 2026-12-06 · https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+• Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement
+  bloomberg-tech · 2026-12-06 · https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement
+
+【股市动态】
+• Investors Look Beyond AI Stocks for 2027
+  bloomberg-tech · 2026-12-06 · https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video
+
+【💰 财经动态】
+• 半年估值暴涨355%，虞仁荣又出手了
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4100081313006601
+• Kioxia Shares Poised to Advance After $14 Billion Buyback Plans
+  bloomberg-tech · 2026-12-07 · https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans
+• 一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了
+  36氪 · 2026-12-06 · https://www.36kr.com/p/4100318887729025
+• 资本收手了吗？11 月照样砸出 261 亿！
+  知识库精读 · 2026-12-06 · https://mp.weixin.qq.com/s/364cRZcc_0jNrZ_M8u1XaQ
+</description>
+      <pubDate>Mon, 07 Dec 2026 08:38:58 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-07</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-07.mp3" length="16278299" type="audio/mpeg"/>
+      <itunes:duration>16:57</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/06 AI日报｜台积电追加千亿投资/英特尔超大封装量产/OpenAI 更新数学仓库</title>
       <description>📋 今日要闻 · 2026-12-06
