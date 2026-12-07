@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 00:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:44:07 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,79 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/08 AI日报｜摩尔线程两万卡交付/特斯拉终止合并谈判/GPT-6.3 灰度流出</title>
+      <description>📋 今日要闻 · 2026-12-08
+
+【AI 基础设施】
+• Most people missed how big the Nov 19 BIS rule is. The AI Diffusion Rule is dead
+  x-semianalysis · 2026-12-07 · https://www.x.com/SemiAnalysis_/status/2130030806638714975
+• 摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练
+  IT之家 · 2026-12-06 · https://www.ithome.com/1/037/721.htm
+• China’s Moore Threads Delivers 20,000 GPUs for AI Cluster
+  bloomberg-tech · 2026-12-06 · https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster
+• BREAKING NEWS🚨: A new TPUv7 submission for the frontier Kimi K3.1 Pro model with
+  x-semianalysis · 2026-12-06 · https://www.x.com/SemiAnalysis_/status/2129657234112090589
+
+【大模型】
+• GPT-6.3大量灰测流出，OpenAI回来了
+  36氪 · 2026-12-07 · https://www.36kr.com/p/4101852503737600
+• 闫俊杰亮相伙伴日，首度揭秘 M4 突破真相、MiniMax「重生故事」
+  知识库精读 · 2026-12-06 · https://mp.weixin.qq.com/s/I4a-9wTtFYxPQvRFDSB8cg
+
+【具身智能模型】
+• 通用大模型开始操控机器人，专有模型还有必要吗？
+  36氪 · 2026-12-07 · https://www.36kr.com/p/4101890328123267
+
+【智能驾驶】
+• 24.98 万元，2026 款理想 i6 首个完整交付月突破 20000 辆
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/257.htm
+• Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong r
+  electrek · 2026-12-07 · https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/
+• 华为乾崑：HUAWEI XSCENE 车载激光投影未来将解锁歌词滚动、小艺互动等功能
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/284.htm
+• Robotaxi Miami
+  x-elonmusk · 2026-12-07 · https://www.x.com/elonmusk/status/2130017394873840005
+
+【AI 消费硬件与脑机】
+• 荣耀与阿里战略签约后的384天
+  36氪 · 2026-12-07 · https://www.36kr.com/p/4101945597592833
+
+【AI Agent】
+• Nvidia, Microsoft, and OpenAI team up to connect AI agents
+  theverge · 2026-12-07 · https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+• Meet Muse: Your Personal AI Agent, Now in the EU
+  meta-newsroom · 2026-12-07 · https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
+• Agent日常任务靠得住吗？斯坦福实测23款，最强只能完成一半
+  36氪 · 2026-12-07 · https://www.36kr.com/p/4102039238050816
+• 离谱，奥特曼的个人Agent开始主动刷新数学世界纪录了…
+  36氪 · 2026-12-07 · https://www.36kr.com/p/4101752291443975
+
+【💰 财经动态】
+• 人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/259.htm
+• SpaceX and Tesla Call Off Talks Toward a Blockbuster Merger
+  bloomberg-tech · 2026-12-07 · https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms
+• SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/278.htm
+• In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+  techcrunch-ai · 2026-12-05 · https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+• Nvidia delays 10-Q report, investigates ex-sales chief for relationship with cus
+  cnbc-top-news · 2026-12-05 · https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+• Nvidia shares fall further as Huang's affair delays financial filing
+  bbc-tech · 2026-12-07 · https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss
+• CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/291.htm
+• 人均价值2800万美元，17岁陈广宇加入一场豪赌
+  36氪 · 2026-12-07 · https://www.36kr.com/p/4101822498248583
+</description>
+      <pubDate>Tue, 08 Dec 2026 05:44:07 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-08</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-08.mp3" length="15258896" type="audio/mpeg"/>
+      <itunes:duration>15:54</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/07 AI日报｜MTT 交付/Rapidus 量产/OpenAI 发布</title>
       <description>📋 今日要闻 · 2026-12-07
