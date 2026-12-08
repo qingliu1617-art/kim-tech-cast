@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 21:44:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:45:00 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,83 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/09 AI日报｜梁汝波兼管大模型/亚马逊变压器运输延期/司法部起诉芯片转运</title>
+      <description>📋 今日要闻 · 2026-12-09
+
+【AI 基础设施】
+• 400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周
+  IT之家 · 2026-12-08 · https://www.ithome.com/1/038/944.htm
+• DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chip
+  engadget · 2026-12-08 · https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/
+• Data Center Capex Growth Heads for Big Slowdown
+  bloomberg-tech · 2026-12-07 · https://www.bloomberg.com/news/videos/2026-12-07/data-center-capex-growth-heads-for-big-slowdown-video
+
+【大模型】
+• 阶跃首席科学家张祥雨：Coding 是物理世界的一种表征
+  知识库精读 · 2026-12-08 · https://mp.weixin.qq.com/s/IyeRWMM8FadW1DMRBare3g
+• 字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战
+  IT之家 · 2026-12-08 · https://www.ithome.com/1/038/841.htm
+• Nano Banana 3 brings precise creative control to your images
+  Google DeepMind · 2026-12-08 · https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+• Google unveils Nano Banana 3 image model supporting transparency and layers
+  arstechnica · 2026-12-08 · https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
+
+【具身智能模型】
+• OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座
+  36氪 · 2026-12-08 · https://www.36kr.com/p/4102975629903368
+
+【智能驾驶】
+• Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y
+  electrek · 2026-12-08 · https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/
+• 马斯克最新访谈：为什么自动驾驶普及后，城市拥堵反而会变得更严重？
+  知识库精读 · 2026-12-08 · https://mp.weixin.qq.com/s/pGhpKlHdnW3wbR0-diz6fA
+• 理想汽车：在 L2 阶段，不对高阶辅助驾驶软件额外收费
+  IT之家 · 2026-12-08 · https://www.ithome.com/1/038/934.htm
+
+【机器人硬件】
+• 天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展
+  IT之家 · 2026-12-08 · https://www.ithome.com/1/038/935.htm
+• Apple’s robot HomeView may launch next year
+  theverge · 2026-12-08 · https://www.theverge.com/tech/1052352/apple-robot-homeview
+• Amazon's Robot Revolution Is Just Beginning
+  bloomberg-tech · 2026-12-08 · https://www.bloomberg.com/news/videos/2026-12-08/amazon-s-robot-revolution-is-just-beginning-video
+
+【AI 消费硬件与脑机】
+• Apple Eyes 2027 Launch for AI-Powered HomeView With a Robotic Arm, Larger Screen
+  bloomberg-tech · 2026-12-08 · https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen
+• Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity
+  techcrunch-ai · 2026-12-08 · https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/
+• Nothing's Ear (note) earbuds cost $199 and come with 300 monthly minutes of free
+  engadget · 2026-12-08 · https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/
+• Dex is making its AI language learning camera even more useful for kids
+  engadget · 2026-12-08 · https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/
+
+【AI Agent】
+• Kimi Code 桌面端官宣支持 Remote SSH，像操作本地电脑一样操作服务器
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/244.htm
+
+【💰 财经动态】
+• Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees
+  marketwatch-top · 2026-12-07 · https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories
+• Nvidia’s stock drops as 10-Q delay raises fresh questions for investors
+  marketwatch-top · 2026-12-07 · https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories
+• Nvidia's credit rating could be next casualty of Jensen Huang scandal
+  cnbc-top-news · 2026-12-08 · https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
+• 高通 25.74 亿新台币收购见臻，提升眼动追踪领域技术实力
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/256.htm
+• 杰普特：与北美某 AI 数据通信客户签订 5 亿美金战略框架协议
+  IT之家 · 2026-12-07 · https://www.ithome.com/1/038/241.htm
+• Inco AI wants to speed up AI inference using, you guessed it, AI agents
+  techcrunch-ai · 2026-12-08 · https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/
+</description>
+      <pubDate>Wed, 09 Dec 2026 05:45:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-09</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-09.mp3" length="15380523" type="audio/mpeg"/>
+      <itunes:duration>16:01</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/08 AI日报｜摩尔线程两万卡交付/特斯拉终止合并谈判/GPT-6.3 灰度流出</title>
       <description>📋 今日要闻 · 2026-12-08
