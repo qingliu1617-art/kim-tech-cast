@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 21:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:44:27 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,89 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/10 AI日报｜美司法部起诉芯片走私/博通 AI 收入增245%/三星 145亿收购冷却商</title>
+      <description>📋 今日要闻 · 2026-12-10
+
+【AI 基础设施】
+• DOJ charges 3 people with smuggling Nvidia chips into China. None of them work f
+  marketwatch-top · 2026-12-08 · https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories
+• Executive linked to Megaspeed charged with diverting Nvidia chips worth billions
+  bbc-business · 2026-12-08 · https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss
+• Nvidia Scandal Fuels Push for Tougher US Chip Export Controls
+  bloomberg-tech · 2026-12-09 · https://www.bloomberg.com/news/videos/2026-12-09/nvidia-scandal-fuels-push-for-tougher-chip-curbs-video
+• US Chip Curbs Divide Beijing and China's AI Firms
+  bloomberg-tech · 2026-12-09 · https://www.bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video
+
+【大模型】
+• PS“已死”？谷歌Nano Banana 3实测：AI生图进入到图层阶段
+  36氪 · 2026-12-09 · https://www.36kr.com/p/4104869877684098
+
+【具身智能模型】
+• 地平线发布 HWM-0 具身基座世界模型：让机器人拿着衣架自主挂衣服，八项仿真评测领跑
+  IT之家 · 2026-12-09 · https://www.ithome.com/1/039/545.htm
+• 李飞飞的3D世界模型，要开源了
+  36氪 · 2026-12-09 · https://www.36kr.com/p/4104915619120649
+
+【智能驾驶】
+• Rivian unveils D2, its lidar-equipped Uber set to debut in 2028
+  electrek · 2026-12-09 · https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/
+• Rivian 发布 D2 无人驾驶出租车：基于 R2 打造，计划 2028 年加入 Uber
+  IT之家 · 2026-12-09 · https://www.ithome.com/1/039/546.htm
+• Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its
+  theverge · 2026-12-09 · https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production
+• Rivian owners can start using the Point to Point assisted driving system as soon
+  engadget · 2026-12-09 · https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/
+
+【机器人硬件】
+• 当具身智能告别Demo，工程能力如何走向家庭机器人
+  36氪 · 2026-12-09 · https://www.36kr.com/p/4104394597811715
+
+【AI Agent】
+• OpenAI、英伟达等联手官宣：Agent共享上下文，谷歌和A社没签名
+  36氪 · 2026-12-08 · https://www.36kr.com/p/4103261361702660
+• 谷歌入局个人 AI 助手赛道，推出 Gemini Minis
+  IT之家 · 2026-12-09 · https://www.ithome.com/1/039/541.htm
+• IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体，应对量子风险
+  IT之家 · 2026-12-09 · https://www.ithome.com/1/039/517.htm
+• As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger
+  techcrunch-ai · 2026-12-09 · https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+
+【股市动态】
+• The AI industry’s era of ‘tremendous self-policing’ is over
+  cnbc-top-news · 2026-12-09 · https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html
+
+【💰 财经动态】
+• Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooli
+  samsung-newsroom · 2026-12-09 · https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth
+• 博通 2026 财年全年归母净利润 454.66 亿美元，同比增长 97%
+  IT之家 · 2026-12-09 · https://www.ithome.com/1/039/576.htm
+• Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%
+  cnbc-top-news · 2026-12-09 · https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+• Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads
+  bloomberg-tech · 2026-12-09 · https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads
+• Nscale Scraps $1.65 Billion Anyscale Deal Amid Cash Crunch
+  bloomberg-tech · 2026-12-09 · https://www.bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video
+• Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse
+  electrek · 2026-12-07 · https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/
+• MERGER NEWS 🗞️ Tesla said in its announcement that the special committees of bot
+  x-ming-tesla · 2026-12-07 · https://www.x.com/tslaming/status/2129906478584836514
+• 群联 11 月营收创同期新高，2027 年 AI 与服务器相关需求依旧强劲
+  IT之家 · 2026-12-09 · https://www.ithome.com/1/039/507.htm
+• Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
+  techcrunch-ai · 2026-12-09 · https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/
+• World Mechanics launches with $30 million to peer inside the AI that powers robo
+  techcrunch-ai · 2026-12-09 · https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/
+• Concept raises $18M to teach AI agents how to be good coworkers
+  techcrunch-ai · 2026-12-08 · https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
+</description>
+      <pubDate>Thu, 10 Dec 2026 05:44:27 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-10</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-10.mp3" length="14425486" type="audio/mpeg"/>
+      <itunes:duration>15:02</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/09 AI日报｜梁汝波兼管大模型/亚马逊变压器运输延期/司法部起诉芯片转运</title>
       <description>📋 今日要闻 · 2026-12-09
