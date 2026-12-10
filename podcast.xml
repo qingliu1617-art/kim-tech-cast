@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 21:44:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:43:40 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,85 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/11 AI日报｜英伟达保留系统所有权/博通 AI 收入创新高/特斯拉 FSD 欧盟表决</title>
+      <description>📋 今日要闻 · 2026-12-11
+
+【AI 基础设施】
+• Nvidia Takes New Steps to Keep Chips Out of China
+  bloomberg-tech · 2026-12-10 · https://www.bloomberg.com/news/videos/2026-12-10/nvidia-takes-new-steps-to-keep-chips-out-of-china-video
+• Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat c
+  theverge · 2026-12-10 · https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
+• The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model
+  wired-ai · 2026-12-10 · https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/
+• Huang Vows to Tighten Control of Chips to Fight Smuggling
+  bloomberg-tech · 2026-12-10 · https://www.bloomberg.com/news/videos/2026-12-10/huang-vows-to-tight-control-of-chips-to-fight-smuggling-video
+• Rubio Calls for Review of AI Chip Diversion to China
+  bloomberg-tech · 2026-12-09 · https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china
+
+【大模型】
+• GPT-6.3猛龙出洞，OpenAl首曝下一代内部模型，跑分惊人
+  36氪 · 2026-12-10 · https://www.36kr.com/p/4105755272709890
+
+【智能驾驶】
+• 2026-12-10 Ming+马斯克 Tesla 动态
+  知识库精读 · 2026-12-10 · https://x.com/tslaming/status/2130657700296188032
+• Rivian Takes Aim at Tesla With Self-Driving Push
+  bloomberg-tech · 2026-12-10 · https://www.bloomberg.com/news/videos/2026-12-10/rivian-takes-aim-at-tesla-with-self-driving-push-video
+• Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new inter
+  engadget · 2026-12-09 · https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/
+• Rivian’s Point-to-Point autonomy is shockingly close to Tesla FSD
+  electrek · 2026-12-09 · https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/
+• Tesla’s 4680 battery chief exits as cells hold back vehicle production
+  electrek · 2026-12-09 · https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/
+
+【机器人硬件】
+• An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing
+  wired-ai · 2026-12-10 · https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/
+
+【AI 消费硬件与脑机】
+• 谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起
+  IT之家 · 2026-12-10 · https://www.ithome.com/1/040/182.htm
+• Google Intelligent Eyewear review: The best vessel for Gemini yet
+  engadget · 2026-12-10 · https://www.engadget.com/2341637/google-intelligent-eyewear-review/
+• Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.
+  arstechnica · 2026-12-10 · https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
+• 亚马逊计划 2027 年起推出新款移动设备，搭载 Alexa
+  IT之家 · 2026-12-10 · https://www.ithome.com/1/040/179.htm
+• XR 眼镜 VITURE 携手滴滴与《影之刃零》，将 174 英寸巨幕搬进网约车后座｜最前线
+  36氪 · 2026-12-10 · https://www.36kr.com/p/4106344304133633
+
+【AI Agent】
+• Popular AI Agent Instinct Expands from iMessage to Android and Own App
+  bloomberg-tech · 2026-12-10 · https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app
+• Hand off more to-dos with new connected apps in Gemini.
+  google-blog · 2026-12-10 · https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/
+• Meta faces UK antitrust investigation over blocking third-party AI agents from W
+  engadget · 2026-12-09 · https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/
+
+【股市动态】
+• 中央定调明年继续“国补”
+  IT之家 · 2026-12-10 · https://www.ithome.com/1/040/127.htm
+
+【💰 财经动态】
+• 博通 Broadcom (AVGO) FY2026 Q4 财报中文总结
+  知识库精读 · 2026-12-10 · https://xcn43uxn9onn.feishu.cn/wiki/SVIPwQl8LiPie8kZTWwc1ryjnFd
+• DeepSeek正在考虑明年初进行2500亿美元估值IPO
+  36氪 · 2026-12-10 · https://www.36kr.com/p/4106255813777282
+• Palantir alums hit $1.35B valuation betting on what AI coding tools miss
+  techcrunch-ai · 2026-12-10 · https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+• Nscale Pauses Work on Data Center for Anthropic Amid Cash Crunch
+  bloomberg-tech · 2026-12-09 · https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic
+• Nvidia has reduced CEO Jensen Huang’s salary to $1
+  techcrunch-ai · 2026-12-09 · https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
+</description>
+      <pubDate>Fri, 11 Dec 2026 05:43:40 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-11</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-11.mp3" length="14225283" type="audio/mpeg"/>
+      <itunes:duration>14:49</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/10 AI日报｜美司法部起诉芯片走私/博通 AI 收入增245%/三星 145亿收购冷却商</title>
       <description>📋 今日要闻 · 2026-12-10
