@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 21:43:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:44:03 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,99 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/12 AI日报｜Rubin 提速 1.89 倍/Astra 原生感知音视频/Cybercab 迈阿密上线</title>
+      <description>📋 今日要闻 · 2026-12-12
+
+【AI 基础设施】
+• BREAKING NEWS: In just 5 weeks, NVIDIA improved their Rubin NVL72 performance by
+  x-semianalysis · 2026-12-11 · https://www.x.com/SemiAnalysis_/status/2131222567939707105
+• Most Data Centers Planned for Texas Don’t Yet Have Customers
+  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers
+• GOOD NEWS 🗞️ SpaceX's $50 billion Colossus 3 has won a key vote in Arizona 🔥  Co
+  x-ming-tesla · 2026-12-10 · https://www.x.com/tslaming/status/2130995695918440744
+
+【大模型】
+• Introducing GPT‑6.3 Astra
+  OpenAI Blog · 2026-12-11 · https://openai.com/index/introducing-gpt-6-3-astra
+• OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model
+  cnbc-top-news · 2026-12-11 · https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
+• OpenAI says GPT-6.3 Astra now natively understands video and audio
+  theverge · 2026-12-11 · https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+• OpenAI Unveils New Astra AI Model After Backlash to Prior Update
+  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update
+• Anthropic又来了：训练中的Mythos 5.2把人类当阻碍，还自创了加密语言
+  36氪 · 2026-12-11 · https://www.36kr.com/p/4107704892917257
+
+【智能驾驶】
+• 特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/779.htm
+• Venturing to Vice City 🏝️
+  x-ashok · 2026-12-10 · https://www.x.com/aelluswamy/status/2131067445020688892
+• GOOD NEWS 🗞️ The first Cybercabs owned by regular people are about to hit the ro
+  x-ming-tesla · 2026-12-11 · https://www.x.com/tslaming/status/2131427037177127000
+
+【机器人硬件】
+• Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧
+  36氪 · 2026-12-11 · https://www.36kr.com/p/4107409597679363
+• 一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/732.htm
+• Power On: Amazon’s Bet on Humanoid Robots
+  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots
+• 贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/749.htm
+• Matic is making a robot with arms
+  theverge · 2026-12-11 · https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
+
+【AI 消费硬件与脑机】
+• 苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/757.htm
+• 雷鸟眼镜第四代彩色光学系统发布：用 DUV 光刻机造光波导，目标改写行业历史
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/739.htm
+• 雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/750.htm
+• Power On: Amazon’s Panos Panay on Plans to Take Alexa Mobile
+  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-panay-on-plans-for-a-mobile-alexa-video
+• Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds
+  theverge · 2026-12-11 · https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue
+
+【AI Agent】
+• 今天，Claude王牌新功能全面开放了，OpenAI反手狙击
+  36氪 · 2026-12-11 · https://www.36kr.com/p/4107188777092608
+• Claude Duet is out of research preview.  It's a proactive agent for work that ch
+  x-claude · 2026-12-10 · https://www.x.com/claudeai/status/2131090969177334183
+• Claude 也在学微信，“小程序广场”上线
+  36氪 · 2026-12-11 · https://www.36kr.com/p/4107431734531972
+• Databricks Targets Wall Street With New AI Product
+  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/videos/2026-12-11/databricks-targets-wall-street-with-new-ai-product-video
+
+【股市动态】
+• 连万亿AI公司都快烧不起了
+  36氪 · 2026-12-10 · https://www.36kr.com/p/4106240068343681
+
+【💰 财经动态】
+• Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for fi
+  cnbc-top-news · 2026-12-11 · https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html
+• Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
+  techcrunch-ai · 2026-12-10 · https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+• 2026-12-11 Ming+马斯克 SpaceX 动态
+  知识库精读 · 2026-12-11 · https://x.com/tslaming/status/2130995695918440744
+• SpaceX-inspired heat pump startup raises $320M to cool data centers
+  techcrunch-ai · 2026-12-11 · https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+• Reflection Robotics’ new model aims to one-shot electronics manufacturing
+  techcrunch-ai · 2026-12-09 · https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+• IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/783.htm
+• Goldman Eyes 10% Cut in Junior Hiring as AI Takes Over Tasks
+  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video
+</description>
+      <pubDate>Sat, 12 Dec 2026 05:44:03 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-12</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-12.mp3" length="15383030" type="audio/mpeg"/>
+      <itunes:duration>16:01</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/11 AI日报｜英伟达保留系统所有权/博通 AI 收入创新高/特斯拉 FSD 欧盟表决</title>
       <description>📋 今日要闻 · 2026-12-11
