@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-13",
+    "guid": "ai-daily-2026-12-13",
+    "title": "12/13 AI日报｜英伟达保留芯片所有权/OpenAI 营收未达目标/昇腾强化软件生态",
+    "description": "📋 今日要闻 · 2026-12-13\n\n【AI 基础设施】\n• Nvidia’s Business Model Faces Major Overhaul\n  bloomberg-tech · 2026-12-12 · https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video\n• Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears befor\n  marketwatch-top · 2026-12-10 · https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories\n• 华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练\n  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/040.htm\n• 英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动\n  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/027.htm\n\n【大模型】\n• 刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7\n  36氪 · 2026-12-12 · https://www.36kr.com/p/4108553687549700\n• GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2\n  36氪 · 2026-12-12 · https://www.36kr.com/p/4108533341095683\n• 谷歌AlphaFold新模型发布！诺奖得主研究50年的酵母，成了AI考场\n  36氪 · 2026-12-12 · https://www.36kr.com/p/4108462954857988\n\n【智能驾驶】\n• GOOD NEWS 🗞️ Tesla just confirmed that FSD (Supervised) is rolling out soon in C\n  x-ming-tesla · 2026-12-12 · https://www.x.com/tslaming/status/2131602946169372781\n\n【机器人硬件】\n• Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a \n  cnbc-top-news · 2026-12-12 · https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html\n\n【AI 消费硬件与脑机】\n• 惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存\n  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/033.htm\n\n【AI Agent】\n• 谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”\n  36氪 · 2026-12-12 · https://www.36kr.com/p/4108533498234369\n• DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，在群聊中收发消息\n  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/036.htm\n\n【💰 财经动态】\n• OpenAI Misses Product Revenue Goal by 42%, WSJ Says\n  bloomberg-tech · 2026-12-11 · https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says\n• OpenAI reportedly sees major revenue slowdown\n  techcrunch-ai · 2026-12-12 · https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n• 海康威视：终止分拆控股子公司海康机器人上市\n  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/035.htm\n• Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle\n  bloomberg-tech · 2026-12-12 · https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle\n• Nvidia Warns of Potentially 'Material' Fines\n  bloomberg-tech · 2026-12-10 · https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-tech-12-10-2026-video\n",
+    "pub_date": "Sun, 13 Dec 2026 05:40:36 +0800",
+    "audio_url": "https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-13.mp3",
+    "audio_size": 10992787,
+    "audio_mime": "audio/mpeg",
+    "duration": "11:27",
+    "cover_url": "https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"
+  },
+  {
     "date": "2026-12-12",
     "guid": "ai-daily-2026-12-12",
     "title": "12/12 AI日报｜Rubin 提速 1.89 倍/Astra 原生感知音视频/Cybercab 迈阿密上线",
