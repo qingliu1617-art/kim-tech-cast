@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-14",
+    "guid": "ai-daily-2026-12-14",
+    "title": "12/14 AI日报｜昇腾出货破百万/AI 证明黎曼猜想/苹果 M7 主打端侧 AI",
+    "description": "📋 今日要闻 · 2026-12-14\n\n【AI 基础设施】\n• Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations\n  bloomberg-tech · 2026-12-12 · https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations\n\n【大模型】\n• 升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验\n  36氪 · 2026-12-13 · https://www.36kr.com/p/4109996474893827\n• OpenAI震撼首发！AI开始创造人类读不懂的数学理论了\n  36氪 · 2026-12-13 · https://www.36kr.com/p/4110135068083969\n• AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活\n  36氪 · 2026-12-13 · https://www.36kr.com/p/4110163670681093\n• 6.3 Astra can create complex software systems, discover new math, automate big c\n  x-sama · 2026-12-12 · https://www.x.com/sama/status/2131870791688175710\n\n【智能驾驶】\n• 消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航\n  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/198.htm\n• RT by @elonmusk: There is no freaking way humans should still be driving at this\n  x-elonmusk · 2026-12-13 · https://www.x.com/XFreeze/status/2132119458923815274\n• RT by @aelluswamy: this new tesla reality view is crazy, it’s running a diffusio\n  x-ashok · 2026-12-13 · https://www.x.com/samyok/status/2131929827586543866\n• SEEING IS BELIEVING 👁️ Tesla's AI chief Ashok Elluswamy just weighed in on wheth\n  x-ming-tesla · 2026-12-13 · https://www.x.com/tslaming/status/2132099177362723066\n• Jess, who is totally blind, just took a \"truly life-changing\" driverless Tesla R\n  x-ming-tesla · 2026-12-12 · https://www.x.com/tslaming/status/2131770952753274959\n\n【机器人硬件】\n• LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/194.htm\n\n【AI 消费硬件与脑机】\n• 史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品\n  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/260.htm\n\n【AI Agent】\n• 微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化\n  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/245.htm\n• Researchers derailed AI cyberattacks with video games\n  theverge · 2026-12-12 · https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\n\n【💰 财经动态】\n• Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says\n  bloomberg-tech · 2026-12-13 · https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says\n• Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next \n  marketwatch-top · 2026-12-13 · https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories\n• NAND 闪存价格持续下跌，三星、SK 海力士、美光考虑削减资本支出\n  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/734.htm\n• 消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期\n  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/020.htm\n",
+    "pub_date": "Mon, 14 Dec 2026 05:39:43 +0800",
+    "audio_url": "https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-14.mp3",
+    "audio_size": 11503115,
+    "audio_mime": "audio/mpeg",
+    "duration": "11:59",
+    "cover_url": "https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"
+  },
+  {
     "date": "2026-12-13",
     "guid": "ai-daily-2026-12-13",
     "title": "12/13 AI日报｜英伟达保留芯片所有权/OpenAI 营收未达目标/昇腾强化软件生态",

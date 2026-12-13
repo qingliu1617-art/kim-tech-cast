@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 21:40:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:39:43 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,67 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/14 AI日报｜昇腾出货破百万/AI 证明黎曼猜想/苹果 M7 主打端侧 AI</title>
+      <description>📋 今日要闻 · 2026-12-14
+
+【AI 基础设施】
+• Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations
+  bloomberg-tech · 2026-12-12 · https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations
+
+【大模型】
+• 升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验
+  36氪 · 2026-12-13 · https://www.36kr.com/p/4109996474893827
+• OpenAI震撼首发！AI开始创造人类读不懂的数学理论了
+  36氪 · 2026-12-13 · https://www.36kr.com/p/4110135068083969
+• AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活
+  36氪 · 2026-12-13 · https://www.36kr.com/p/4110163670681093
+• 6.3 Astra can create complex software systems, discover new math, automate big c
+  x-sama · 2026-12-12 · https://www.x.com/sama/status/2131870791688175710
+
+【智能驾驶】
+• 消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航
+  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/198.htm
+• RT by @elonmusk: There is no freaking way humans should still be driving at this
+  x-elonmusk · 2026-12-13 · https://www.x.com/XFreeze/status/2132119458923815274
+• RT by @aelluswamy: this new tesla reality view is crazy, it’s running a diffusio
+  x-ashok · 2026-12-13 · https://www.x.com/samyok/status/2131929827586543866
+• SEEING IS BELIEVING 👁️ Tesla's AI chief Ashok Elluswamy just weighed in on wheth
+  x-ming-tesla · 2026-12-13 · https://www.x.com/tslaming/status/2132099177362723066
+• Jess, who is totally blind, just took a "truly life-changing" driverless Tesla R
+  x-ming-tesla · 2026-12-12 · https://www.x.com/tslaming/status/2131770952753274959
+
+【机器人硬件】
+• LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造
+  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/194.htm
+
+【AI 消费硬件与脑机】
+• 史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品
+  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/260.htm
+
+【AI Agent】
+• 微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化
+  IT之家 · 2026-12-13 · https://www.ithome.com/1/041/245.htm
+• Researchers derailed AI cyberattacks with video games
+  theverge · 2026-12-12 · https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+【💰 财经动态】
+• Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says
+  bloomberg-tech · 2026-12-13 · https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says
+• Micron could bump Nvidia as the S&amp;P 500’s top profit grower this year. Its next 
+  marketwatch-top · 2026-12-13 · https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
+• NAND 闪存价格持续下跌，三星、SK 海力士、美光考虑削减资本支出
+  IT之家 · 2026-12-11 · https://www.ithome.com/1/040/734.htm
+• 消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期
+  IT之家 · 2026-12-12 · https://www.ithome.com/1/041/020.htm
+</description>
+      <pubDate>Mon, 14 Dec 2026 05:39:43 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-14</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-14.mp3" length="11503115" type="audio/mpeg"/>
+      <itunes:duration>11:59</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/13 AI日报｜英伟达保留芯片所有权/OpenAI 营收未达目标/昇腾强化软件生态</title>
       <description>📋 今日要闻 · 2026-12-13
