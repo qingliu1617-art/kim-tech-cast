@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 21:39:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:45:53 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,95 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/16 AI日报｜英伟达暂停对华出货/海光发布深算四号/特斯拉智驾获欧盟批准</title>
+      <description>📋 今日要闻 · 2026-12-16
+
+【AI 基础设施】
+• Nvidia reportedly pauses AI chip shipments to China
+  techcrunch-ai · 2026-12-15 · https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+• 海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景
+  IT之家 · 2026-12-14 · https://www.ithome.com/1/041/745.htm
+• Rep Quigley Seeks Nvidia National Security Assessment
+  bloomberg-tech · 2026-12-13 · https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video
+
+【大模型】
+• DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力
+  IT之家 · 2026-12-14 · https://www.ithome.com/1/041/764.htm
+• ChatGPT正式上线重大改版，Chat与Work合二为一
+  36氪 · 2026-12-15 · https://www.36kr.com/p/4113327277999622
+• How Gemini 4 is helping scientists accelerate their research
+  Google DeepMind · 2026-12-15 · https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+
+【具身智能模型】
+• 梁文锋，来抢机器人的饭碗了
+  36氪 · 2026-12-15 · https://www.36kr.com/p/4113369473681153
+• 物理AI的Scaling，群核从真实世界找答案
+  36氪 · 2026-12-15 · https://www.36kr.com/p/4113454730069508
+
+【智能驾驶】
+• Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’
+  electrek · 2026-12-15 · https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/
+• Thank you to the European Union member countries who voted overwhelmingly to app
+  x-elonmusk · 2026-12-15 · https://www.x.com/elonmusk/status/2132871227039416589
+• $TSLA 🇪🇺 EU countries just voted to approve FSD, with Norway, Iceland, and Liech
+  x-ming-tesla · 2026-12-15 · https://www.x.com/tslaming/status/2132832759752077820
+• BOOM 🇪🇺 EU countries have voted YES on Tesla Assisted Driving 🔥  Once Brussels m
+  x-ming-tesla · 2026-12-15 · https://www.x.com/tslaming/status/2132786838528249980
+• 吉利千里浩瀚 G‑ASD 官宣开启主驾无人公开道路测试
+  IT之家 · 2026-12-15 · https://www.ithome.com/1/042/459.htm
+
+【机器人硬件】
+• Will a cuter robot get physical AI into homes faster?
+  techcrunch-ai · 2026-12-15 · https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
+
+【AI 消费硬件与脑机】
+• 補充幾個 OpenAI 首款消費級 AI 硬體裝置訊息：  1. 預計於 2Q27 量產（vs. 原本預計 1Q27），2027 年出...
+  x-mingchi-kuo · 2026-12-15 · https://www.x.com/mingchikuo/status/2132788850657546654
+• OpenAI手撕苹果大戏：挖走400员工，拉拢“果链”，在中国开公司
+  36氪 · 2026-12-14 · https://www.36kr.com/p/4111905048036873
+
+【AI Agent】
+• OpenAI’s Skydive Will Let Users Control Computers by Voice At Human Speed
+  bloomberg-tech · 2026-12-14 · https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed
+• Meet Skydive
+  OpenAI Blog · 2026-12-14 · https://openai.com/index/meet-skydive
+• OpenAI’s Skydive offers high-speed voice-controlled computer use
+  techcrunch-ai · 2026-12-14 · https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+
+【股市动态】
+• Wholesale prices fell 0.1% in November, but core excluding food and energy rose 
+  cnbc-top-news · 2026-12-15 · https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html
+• Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern
+  cnbc-top-news · 2026-12-14 · https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html
+
+【💰 财经动态】
+• 甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正
+  IT之家 · 2026-12-15 · https://www.ithome.com/1/042/490.htm
+• Oracle Reports Revenue That Tops Estimates on Cloud Demand
+  bloomberg-tech · 2026-12-14 · https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand
+• Oracle stock pops on earnings beat and 80% jump in cloud revenue
+  cnbc-top-news · 2026-12-14 · https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+• Perplexity raises at $35 billion valuation with participation from Nvidia
+  techcrunch-ai · 2026-12-14 · https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+• Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab
+  bloomberg-tech · 2026-12-14 · https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab
+• Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt
+  bloomberg-tech · 2026-12-14 · https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project
+• 戴盟再获数亿元战略融资，半年累计融资 10 亿
+  IT之家 · 2026-12-14 · https://www.ithome.com/1/041/684.htm
+• 850 亿日元成交：瑞萨官宣收购夏普三重龟山二厂，将改建为半导体工厂
+  IT之家 · 2026-12-15 · https://www.ithome.com/1/042/470.htm
+• LG Innotek 宣布向半导体基板领域投资 3 万亿韩元，提升 FC-BGA 基板产能
+  IT之家 · 2026-12-15 · https://www.ithome.com/1/042/487.htm
+</description>
+      <pubDate>Wed, 16 Dec 2026 05:45:53 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-16</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-16.mp3" length="13980359" type="audio/mpeg"/>
+      <itunes:duration>14:34</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/14 AI日报｜昇腾出货破百万/AI 证明黎曼猜想/苹果 M7 主打端侧 AI</title>
       <description>📋 今日要闻 · 2026-12-14
