@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 21:45:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:44:53 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,81 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/17 AI日报｜Gemini 安全模型推出/昇腾刷新推理速度/谷歌 10 亿美元和解</title>
+      <description>📋 今日要闻 · 2026-12-17
+
+【AI 基础设施】
+• 单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/130.htm
+• China says Donald Trump and Xi Jinping agreed to "cooperate" on chips
+  arstechnica · 2026-12-16 · https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
+• Senators push for an immediate halt of Nvidia AI chip sales to China and Southea
+  marketwatch-top · 2026-12-14 · https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories
+
+【大模型】
+• Gemini Decision 2: A frontier decision model
+  Google DeepMind · 2026-12-15 · https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+• 谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/183.htm
+• Advancing frontier cyber defense with Gemini Titanium
+  Google DeepMind · 2026-12-16 · https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+• Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live
+  Google DeepMind · 2026-12-16 · https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+
+【具身智能模型】
+• 地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/158.htm
+
+【智能驾驶】
+• Tesla's self-driving system approved for whole of EU
+  bbc-tech · 2026-12-15 · https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&amp;at_campaign=rss
+• Tesla finally has the guts to seek a California driverless testing permit
+  electrek · 2026-12-16 · https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/
+• 开源辅助驾驶系统 openpilot 发布十年后正式推出 1.0 版本，支持来自 26 个品牌的 335 款汽车
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/165.htm
+• 北汽 L3 级自动驾驶上路通行试点运营满一周年：累计订单里程破 20.8 万公里，0 违章、0 事故
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/159.htm
+• Tesla hit with Canada-wide class action over HW3 self-driving promise
+  electrek · 2026-12-15 · https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/
+
+【机器人硬件】
+• Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulati
+  Hugging Face · 2026-12-15 · https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+
+【AI 消费硬件与脑机】
+• Muse arrives on Meta AI glasses in the US
+  techcrunch-ai · 2026-12-16 · https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/
+• Apple Vision Pro availability has reportedly dried up at most of Apple’s stores
+  theverge · 2026-12-16 · https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply
+
+【股市动态】
+• US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
+  bbc-tech · 2026-12-16 · https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss
+• Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concer
+  cnbc-top-news · 2026-12-16 · https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html
+
+【💰 财经动态】
+• 消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/180.htm
+• 苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X 内存，用于其自研 5G 基带
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/155.htm
+• Apple announces $8.5 billion deal with Micron for memory
+  cnbc-top-news · 2026-12-16 · https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html
+• Google to Pay $1 Billion, Let Schools Limit AI in Searches
+  bloomberg-tech · 2026-12-16 · https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal
+• Ramp’s valuation nearly doubles in 6 months with $3B raise
+  techcrunch-ai · 2026-12-16 · https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/
+• 中兴通讯：拟向长鑫存储香港发行 1.48 亿股新 H 股，募资约 26.44 亿港元、用于算力产品研发投入
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/141.htm
+</description>
+      <pubDate>Thu, 17 Dec 2026 05:44:53 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-17</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-17.mp3" length="12940477" type="audio/mpeg"/>
+      <itunes:duration>13:29</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/16 AI日报｜英伟达暂停对华出货/海光发布深算四号/特斯拉智驾获欧盟批准</title>
       <description>📋 今日要闻 · 2026-12-16
