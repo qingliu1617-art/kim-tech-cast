@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 21:44:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:42:50 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,89 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/18 AI日报｜GPT-6.3 证明数学难题/美光纽约建 HBM 基地/英伟达承诺平台中立</title>
+      <description>📋 今日要闻 · 2026-12-18
+
+【AI 基础设施】
+• DeepSeek 1214 拿下昇腾 910B4，实测手搓Triton算子飙到 1707 tok/s：AI 越能干，Infra 工程师越稀缺
+  36氪 · 2026-12-17 · https://www.36kr.com/p/4116159159633672
+• Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China
+  techcrunch-ai · 2026-12-17 · https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+• 部分采用混合键合：消息称美光已开发出 "2-2-2-2" 结构 HBM 内存样品
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/142.htm
+
+【大模型】
+• Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for acce
+  zdnet · 2026-12-16 · https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/
+• Google launches its most powerful cyber AI model as rival labs weigh hacking ris
+  cnbc-top-news · 2026-12-16 · https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html
+• 150年拉马努金难题大结局，GPT-6.3交出完整证明，Lean验证通过
+  36氪 · 2026-12-17 · https://www.36kr.com/p/4116138670835462
+• 谷歌突然发布两款语音大模型，Gemini首次实现边看、边听、边说
+  36氪 · 2026-12-17 · https://www.36kr.com/p/4115997630219781
+• People are going viral turning GPT-6.3 Astra into a surveillance machine
+  theverge · 2026-12-17 · https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
+
+【智能驾驶】
+• US Senate approves ban on cars made by Chinese automakers
+  engadget · 2026-12-17 · https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/
+• Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two
+  electrek · 2026-12-17 · https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/
+• Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it
+  electrek · 2026-12-17 · https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/
+• Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service
+  electrek · 2026-12-16 · https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/
+
+【机器人硬件】
+• 波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢
+  IT之家 · 2026-12-17 · https://www.ithome.com/1/043/732.htm
+
+【AI 消费硬件与脑机】
+• Science Corp. is making a "living" brain implant
+  arstechnica · 2026-12-17 · https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/
+• Muse is starting to roll out to Meta's smart glasses but it can't do everything 
+  engadget · 2026-12-16 · https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/
+• 小米、字节、美团前高管扎堆入局，智能戒指一夜成了AI硬件新风口？
+  36氪 · 2026-12-17 · https://www.36kr.com/p/4116176824850050
+
+【AI Agent】
+• 让Agent操控物理设备，Anthropic和Arm一起造了个通用“接口”
+  36氪 · 2026-12-17 · https://www.36kr.com/p/4115783624328707
+• 谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能
+  IT之家 · 2026-12-16 · https://www.ithome.com/1/043/166.htm
+
+【股市动态】
+• Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-a
+  bbc-tech · 2026-12-17 · https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&amp;at_campaign=rss
+• Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
+  cnbc-top-news · 2026-12-17 · https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
+
+【💰 财经动态】
+• 全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地
+  IT之家 · 2026-12-17 · https://www.ithome.com/1/043/770.htm
+• 美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案
+  IT之家 · 2026-12-17 · https://www.ithome.com/1/043/768.htm
+• Micron beats on earnings as revenue more than quadruples
+  cnbc-top-news · 2026-12-17 · https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+• Micron Outlook Underwhelms Investors After AI-Fueled Rally
+  bloomberg-tech · 2026-12-17 · https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally
+• Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny
+  bloomberg-tech · 2026-12-17 · https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny
+• Nvidia Proposes Revenue-Sharing Terms to Cloud Providers
+  bloomberg-tech · 2026-12-17 · https://www.bloomberg.com/news/videos/2026-12-17/nvidia-proposes-revenue-sharing-terms-to-cloud-providers-video
+• Cyera, a cybersecurity startup focused on agent safety, raises $1B
+  techcrunch-ai · 2026-12-16 · https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
+• OpenAI eyes retail investors in new job posting ahead of expected IPO
+  cnbc-top-news · 2026-12-17 · https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
+</description>
+      <pubDate>Fri, 18 Dec 2026 05:42:50 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-18</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-18.mp3" length="13432415" type="audio/mpeg"/>
+      <itunes:duration>13:59</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/17 AI日报｜Gemini 安全模型推出/昇腾刷新推理速度/谷歌 10 亿美元和解</title>
       <description>📋 今日要闻 · 2026-12-17
