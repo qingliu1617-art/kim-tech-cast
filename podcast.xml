@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 21:42:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:21:41 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,89 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/21 AI日报｜GPT-Ada 设计 CPU 核/美光 HBM 产能售罄/谷歌发布 Helium 模型</title>
+      <description>📋 今日要闻 · 2026-12-21
+
+【AI 基础设施】
+• OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍
+  IT之家 · 2026-12-21 · https://www.ithome.com/1/045/399.htm
+• 英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU
+  IT之家 · 2026-12-21 · https://www.ithome.com/1/045/326.htm
+
+【大模型】
+• OpenAI claims to have solved another prestigious Millennium Prize problem in mat
+  theverge · 2026-12-20 · https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+• 谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍
+  IT之家 · 2026-12-18 · https://www.ithome.com/1/044/345.htm
+• Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen
+  arstechnica · 2026-12-18 · https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+• Introducing Gemini Helium
+  google-blog · 2026-12-18 · https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+
+【智能驾驶】
+• 新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起
+  IT之家 · 2026-12-18 · https://www.ithome.com/1/044/309.htm
+• GOOD NEWS 🚖 Tesla has registered 52 more Cybercabs in Texas 🔥 At 1,613 vehicles,
+  x-ming-tesla · 2026-12-18 · https://www.x.com/tslaming/status/2133918453966794859
+• GOOD NEWS 🚖 Arizona has cleared Tesla to test Robotaxis with nobody in the drive
+  x-ming-tesla · 2026-12-18 · https://www.x.com/tslaming/status/2133867115669274820
+• 华境汽车与宁德时代、时代电服将建设第三代巧克力换电站，首款车型 2027 年第二季度亮相
+  IT之家 · 2026-12-18 · https://www.ithome.com/1/044/295.htm
+• 华境 S 五座版上市：全系标配华为乾崑科技和宁德时代电芯，超级置换价 17.68 万元起
+  IT之家 · 2026-12-18 · https://www.ithome.com/1/044/264.htm
+
+【机器人硬件】
+• 物理 AI 时代真的来了  中国的人形机器人居然能后空翻三周了, 这到底是怎么做到的???
+  x-serenity · 2026-12-19 · https://www.x.com/aleabitoreddit/status/2134096226656370855
+
+【AI 消费硬件与脑机】
+• OpenAI联手三星，正开发语音唤醒功能
+  36氪 · 2026-12-21 · https://www.36kr.com/p/4121746837655560
+• AI新硬件，玩不转了？
+  36氪 · 2026-12-21 · https://www.36kr.com/p/4121909283213313
+
+【AI Agent】
+• 亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息
+  IT之家 · 2026-12-21 · https://www.ithome.com/1/045/397.htm
+• Instinct is the first AI agent given access to Amazon listings
+  theverge · 2026-12-21 · https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+• Amazon Teams Up With AI Personal Assistant Startup Instinct
+  bloomberg-tech · 2026-12-21 · https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct
+• AI浏览器退潮之际，美团推出Tabbit 2.0另有打算
+  36氪 · 2026-12-21 · https://www.36kr.com/p/4121878449557511
+
+【股市动态】
+• Japan lifts interest rate again, ending the year with most hikes since 1989
+  bbc-business · 2026-12-18 · https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&amp;at_campaign=rss
+• Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live upda
+  cnbc-top-news · 2026-12-18 · https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html
+• Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead
+  cnbc-top-news · 2026-12-18 · https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html
+• Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait 
+  cnbc-top-news · 2026-12-18 · https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
+• Five market surprises JPMorgan Asset Management says could happen in 2027
+  cnbc-top-news · 2026-12-18 · https://www.cnbc.com/2026/12/18/-jpmorgan-asset-management-2027-market-surprises.html
+
+【💰 财经动态】
+• 美光 Micron (MU) FY2027 Q1 财报中文总结
+  知识库精读 · 2026-12-18 · https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+• 价格显著上涨：美光 2027 年 HBM 内存产能已全部售罄，价格与供货规模均已敲定
+  IT之家 · 2026-12-18 · https://www.ithome.com/1/044/252.htm
+• 欧盟宣布统一审查英伟达近 130 亿美元收购 Hugging Face 交易
+  IT之家 · 2026-12-21 · https://www.ithome.com/1/045/365.htm
+• 高通宣布全球裁员，消息称涉及部分中国区员工
+  IT之家 · 2026-12-18 · https://www.ithome.com/1/044/262.htm
+• 蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份
+  IT之家 · 2026-12-21 · https://www.ithome.com/1/045/288.htm
+</description>
+      <pubDate>Mon, 21 Dec 2026 23:21:41 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-21</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-21.mp3" length="13965313" type="audio/mpeg"/>
+      <itunes:duration>14:33</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/18 AI日报｜GPT-6.3 证明数学难题/美光纽约建 HBM 基地/英伟达承诺平台中立</title>
       <description>📋 今日要闻 · 2026-12-18
