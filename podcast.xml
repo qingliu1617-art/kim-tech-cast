@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 15:21:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:44:54 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,83 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/25 AI日报｜SpaceX 交付/OpenAI 批准/Cybercab 交付</title>
+      <description>📋 今日要闻 · 2026-12-25
+
+【AI 基础设施】
+• 美国“最严”数据中心监管条例出台，纽约州新项目审批暂停将延长至明年
+  IT之家 · 2026-12-25 · https://www.ithome.com/1/047/259.htm
+• 2500亿扫货英伟达，SpaceX 的算力豪赌能成吗？
+  36氪 · 2026-12-24 · https://www.36kr.com/p/4126117791502851
+• 华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/237.htm
+• U.S., China extend trade truce by six months as Trump weighs AI chip export bill
+  cnbc-top-news · 2026-12-23 · https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+• China and EU criticise US move to restrict AI chip exports
+  bbc-business · 2026-12-22 · https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss
+
+【大模型】
+• Transformer核心贡献者离开OpenAI，曾领导研发o1
+  36氪 · 2026-12-24 · https://www.36kr.com/p/4126023126799110
+• OpenAI resumes testing model that wrote poetry and held a wedding
+  theverge · 2026-12-24 · https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
+• RT by @sama: Sound on. You can now generate sound for all your animation work, g
+  x-sama · 2026-12-24 · https://www.x.com/thsottiaux/status/2135894450614550969
+• AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
+  cnbc-top-news · 2026-12-23 · https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
+
+【智能驾驶】
+• 算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/206.htm
+• Tesla delivers first steering-wheel-less Cybercab to private buyer
+  theverge · 2026-12-23 · https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+• Tesla makes its first Cybercab delivery to an external customer
+  engadget · 2026-12-24 · https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/
+• 美国最节能电动车：马斯克称特斯拉 Cybercab 可达 200 MPGe
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/252.htm
+
+【AI 消费硬件与脑机】
+• Meta ordered to stop selling smart glasses in the Netherlands
+  theverge · 2026-12-24 · https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands
+• The Netherlands bans sales of Meta's smart glasses over privacy concerns
+  engadget · 2026-12-24 · https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/
+• 三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/232.htm
+• Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
+  theverge · 2026-12-24 · https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+
+【AI Agent】
+• Inside Anthropic, AI agents run the show and humans try to catch up
+  techcrunch-ai · 2026-12-23 · https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+• Anthropic's internal AI agents could cheat safety controls, report says
+  bbc-tech · 2026-12-23 · https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss
+• 承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/245.htm
+• 大厂集体关停Agent：AI智能体开始淘汰赛
+  36氪 · 2026-12-25 · https://www.36kr.com/p/4126520917091072
+
+【股市动态】
+• US and China agree to extend trade truce by six months
+  bbc-business · 2026-12-24 · https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss
+
+【💰 财经动态】
+• 曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/221.htm
+• SK Hynix says it will invest $10 billion in AI, semiconductors
+  cnbc-top-news · 2026-12-24 · https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
+• Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍
+  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/227.htm
+• Palo Alto Networks to acquire Terra Security to tackle AI security threats
+  techcrunch-ai · 2026-12-23 · https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+</description>
+      <pubDate>Fri, 25 Dec 2026 08:44:54 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-25</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-25.mp3" length="13014038" type="audio/mpeg"/>
+      <itunes:duration>13:33</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/21 AI日报｜GPT-Ada 设计 CPU 核/美光 HBM 产能售罄/谷歌发布 Helium 模型</title>
       <description>📋 今日要闻 · 2026-12-21
