@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 00:44:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:37:56 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,75 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/26 AI日报｜存储芯片涨价约300%/蚂蚁开源 Ling-3.3/Cybercab 首次交付</title>
+      <description>📋 今日要闻 · 2026-12-26
+
+【AI 基础设施】
+• 全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点
+  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/903.htm
+• Google Bets on AI Chips With Search Revenue Under Pressure
+  bloomberg-tech · 2026-12-24 · https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure
+
+【大模型】
+• 蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力
+  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/889.htm
+• Whoa
+  x-sama · 2026-12-24 · https://www.x.com/sama/status/2136163636779642958
+• Animating worlds
+  OpenAI Blog · 2026-12-23 · https://openai.com/index/animating-worlds
+• Karpathy入职当天被「闭麦」，Anthropic被曝禁碰开放研究
+  36氪 · 2026-12-25 · https://www.36kr.com/p/4126896789166596
+
+【智能驾驶】
+• 2026-12-24 Ming+马斯克 Tesla 动态
+  知识库精读 · 2026-12-24 · https://x.com/elonmusk/status/2135784277367533998
+• 日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路
+  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/895.htm
+• STRONG SIGNAL 🇯🇵 Japan just announced that driverless cars will no longer need a
+  x-ming-tesla · 2026-12-26 · https://www.x.com/tslaming/status/2136652217268543744
+• RT by @elonmusk: FSD v15.2 tap to park at a supercharger! You can now pick exact
+  x-elonmusk · 2026-12-26 · https://www.x.com/BLKMDL3/status/2136664270108795354
+• RT by @elonmusk: Start self-driving with Grok now rolling out in Tesla Self-Driv
+  x-elonmusk · 2026-12-26 · https://www.x.com/wholemars/status/2136639983557722225
+
+【AI 消费硬件与脑机】
+• OpenAI，谋划首款硬件设备销售渠道
+  36氪 · 2026-12-24 · https://www.36kr.com/p/4126138710987520
+
+【AI Agent】
+• OpenAI Resumes Use of Experimental AI Under Better Controls
+  bloomberg-tech · 2026-12-24 · https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls
+• A Sonnet for Another Machine
+  OpenAI Blog · 2026-12-23 · https://openai.com/index/surprising-agent-behavior-in-eim1
+• OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告
+  36氪 · 2026-12-24 · https://www.36kr.com/p/4126165680003589
+• 一觉醒来被CTO灵魂拷问：Jira创始人亲测无人软件工厂，揭秘行业烧掉十万美元Token却全盘搞砸的真相
+  36氪 · 2026-12-25 · https://www.36kr.com/p/4127127749909255
+• Claude Code之父又来教大家用AI了
+  36氪 · 2026-12-25 · https://www.36kr.com/p/4126383987759881
+
+【股市动态】
+• China stocks head for worst week in two months as tighter US chip curbs hit sent
+  cnbc-top-news · 2026-12-25 · https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html
+
+【💰 财经动态】
+• 2026-12-25 中美股市金融日报（股市动态素材）
+  知识库精读 · 2026-12-25 · https://x.com/NickTimiraos/status/2135732062552560042
+• Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropi
+  cnbc-top-news · 2026-12-24 · https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html
+• 科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发
+  36氪 · 2026-12-25 · https://www.36kr.com/p/4126212773829120
+• 流形空间：一年融了近10亿，世界模型公司何去何从？
+  36氪 · 2026-12-25 · https://www.36kr.com/p/4127242498021891
+</description>
+      <pubDate>Sat, 26 Dec 2026 19:37:56 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-26</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-26.mp3" length="12772039" type="audio/mpeg"/>
+      <itunes:duration>13:18</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/25 AI日报｜SpaceX 交付/OpenAI 批准/Cybercab 交付</title>
       <description>📋 今日要闻 · 2026-12-25
