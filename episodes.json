@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-27",
+    "guid": "ai-daily-2026-12-27",
+    "title": "12/27 AI日报｜天胜一号 GPGPU 点亮/声湃限制 Claude 访问/通用座舱接入 Gemini",
+    "description": "📋 今日要闻 · 2026-12-27\n\n【AI 基础设施】\n• 2026-12-26 Ming+马斯克 SpaceX 动态\n  知识库精读 · 2026-12-26 · https://x.com/elonmusk/status/2136508265571721228\n• 四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮\n  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/902.htm\n\n【大模型】\n• 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源\n  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/928.htm\n• 22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可\n  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/920.htm\n• RT by @elonmusk: SpaceX is now using 91% of its rated rack power while training \n  x-elonmusk · 2026-12-26 · https://www.x.com/XFreeze/status/2136755045752508520\n\n【智能驾驶】\n• 谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ\n  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/967.htm\n\n【机器人硬件】\n• 天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型\n  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/975.htm\n\n【AI Agent】\n• Claude被曝偷偷删除蛋白质数据，斯坦福学者怒发警告\n  36氪 · 2026-12-26 · https://www.36kr.com/p/4128318571308552\n• 微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙\n  IT之家 · 2026-12-24 · https://www.ithome.com/1/047/256.htm\n\n【💰 财经动态】\n• 又一家70亿美金独角兽，给AI做搜索，一门被低估的超级生意\n  36氪 · 2026-12-25 · https://www.36kr.com/p/4127588085078536\n• AI行业的年度账本：5190亿美元进账，一句“转人工”出账\n  36氪 · 2026-12-24 · https://www.36kr.com/p/4125837699438215\n",
+    "pub_date": "Sun, 27 Dec 2026 05:56:18 +0800",
+    "audio_url": "https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-27.mp3",
+    "audio_size": 13109750,
+    "audio_mime": "audio/mpeg",
+    "duration": "13:39",
+    "cover_url": "https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"
+  },
+  {
     "date": "2026-12-26",
     "guid": "ai-daily-2026-12-26",
     "title": "12/26 AI日报｜存储芯片涨价约300%/蚂蚁开源 Ling-3.3/Cybercab 首次交付",
