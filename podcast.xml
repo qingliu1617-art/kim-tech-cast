@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 00:32:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:01:56 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,87 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/29 AI日报｜摩尔线程发布 S6000/英伟达研发 2 万亿模型/比亚迪城市领航免费</title>
+      <description>📋 今日要闻 · 2026-12-29
+
+【AI 基础设施】
+• 摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/773.htm
+• DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/777.htm
+• Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+  bbc-tech · 2026-12-28 · https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss
+• Megaspeed Charged by Singapore for Smuggling Nvidia Chips
+  bloomberg-tech · 2026-12-28 · https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges
+• 中芯国际谢志峰：与台积电差距在扩大 已拉到五六年
+  知识库精读 · 2026-12-28 · https://mp.weixin.qq.com/s/jBFjCAwIGeGDRTB-tw4ZeQ
+
+【大模型】
+• 英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/780.htm
+• Q4 2026 was a record quarter for AI models. The pace of model releases has now n
+  x-semianalysis · 2026-12-28 · https://www.x.com/SemiAnalysis_/status/2137337925952024709
+• Take the four largest AI labs. OpenAI, Anthropic, Google and xAI released 26 fla
+  x-semianalysis · 2026-12-28 · https://www.x.com/SemiAnalysis_/status/2137337927294161164
+• Yet even at this pace, the Big Four accounted for just 31 of the 228 models rele
+  x-semianalysis · 2026-12-28 · https://www.x.com/SemiAnalysis_/status/2137337928653115699
+
+【具身智能模型】
+• 腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/787.htm
+
+【智能驾驶】
+• 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/226.htm
+• Tesla still doesn’t know how much compute self-driving needs
+  electrek · 2026-12-28 · https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/
+• A Tesla on FSD sat at a railroad crossing for nine minutes with the gates wide o
+  x-ming-tesla · 2026-12-28 · https://www.x.com/tslaming/status/2137517717540512140
+• SEEING IS BELIEVING 🚖 Around 200 Tesla Cybercabs are parked right across the lak
+  x-ming-tesla · 2026-12-28 · https://www.x.com/tslaming/status/2137441841180205115
+
+【机器人硬件】
+• LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/808.htm
+• 宇树全开源 Unitree Dex5-S 转笔与遥操新技能
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/648.htm
+
+【AI 消费硬件与脑机】
+• 曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/713.htm
+• With the Echo Show 16, Amazon finally put a computer in my kitchen
+  theverge · 2026-12-28 · https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display
+
+【股市动态】
+• Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop 
+  marketwatch-top · 2026-12-28 · https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
+• Market Optimism Overlooks AI Spending Risks: Noviskis
+  bloomberg-tech · 2026-12-28 · https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video
+• Trades That Defined 2026
+  bloomberg-tech · 2026-12-28 · https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video
+
+【💰 财经动态】
+• OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/782.htm
+• Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety
+  bloomberg-tech · 2026-12-28 · https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety
+• Meanwhile, Anthropic’s compute and infrastructure spending more than quadrupled 
+  x-semianalysis · 2026-12-28 · https://www.x.com/SemiAnalysis_/status/2137337931564028404
+• AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush
+  bloomberg-tech · 2026-12-28 · https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush
+
+【🎙️ 关键人物：Andrew Bosworth】
+• 跨国串门儿计划 #882. Muse 能取代 iPhone 吗？对话 Meta CTO 与苹果前 UI 负责人
+  知识库精读 · 2026-12-28 · https://www.xiaoyuzhoufm.com/episode/6b3153aa9f0fd4d03803396c
+</description>
+      <pubDate>Tue, 29 Dec 2026 06:01:56 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-29</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-29.mp3" length="22340379" type="audio/mpeg"/>
+      <itunes:duration>23:16</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/28 AI日报｜比亚迪公布 L3 时间表/OpenAI 宣称证明 BSD/海思发布 Hi3322V</title>
       <description>📋 今日要闻 · 2026-12-28
