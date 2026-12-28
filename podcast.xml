@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 21:56:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:32:53 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,57 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/28 AI日报｜比亚迪公布 L3 时间表/OpenAI 宣称证明 BSD/海思发布 Hi3322V</title>
+      <description>📋 今日要闻 · 2026-12-28
+
+【AI 基础设施】
+• 华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0
+  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/896.htm
+• 全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白
+  IT之家 · 2026-12-26 · https://www.ithome.com/1/047/891.htm
+
+【大模型】
+• Seedance到了最危险的时刻
+  知识库精读 · 2026-12-27 · https://mp.weixin.qq.com/s/0Kr6SVCucThK4dHJCJea-A
+• 谷歌开始为 Gemini 新模型部署防滥用措施，禁止破解密码学方案
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/278.htm
+• 谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/262.htm
+• 再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/260.htm
+
+【智能驾驶】
+• 比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/225.htm
+• 比亚迪：面向消费者的 L3 有望 2028 年公告上牌
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/224.htm
+• IT早报 1228：华为何刚透露鸿蒙出海已在布局；腾讯网盘内测；比亚迪发布天神之眼 C 城市领航（视觉版）；REDMI K90 刷入 iOS 26；华为鸿蒙 P
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/275.htm
+
+【机器人硬件】
+• 智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/237.htm
+
+【AI Agent】
+• Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/214.htm
+
+【💰 财经动态】
+• 比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议
+  IT之家 · 2026-12-27 · https://www.ithome.com/1/048/217.htm
+
+【🎙️ 关键人物：杨硕】
+• 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+  知识库精读 · 2026-12-27 · https://www.xiaoyuzhoufm.com/episode/6b23d550ee39310e2e01dafc
+</description>
+      <pubDate>Mon, 28 Dec 2026 08:32:53 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-28</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-28.mp3" length="16166704" type="audio/mpeg"/>
+      <itunes:duration>16:50</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/27 AI日报｜天胜一号 GPGPU 点亮/声湃限制 Claude 访问/通用座舱接入 Gemini</title>
       <description>📋 今日要闻 · 2026-12-27
