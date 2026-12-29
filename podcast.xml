@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 22:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:58:03 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -24,6 +24,85 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>12/30 AI日报｜特朗普拒签芯片法案/Gemini 代码被窃取/南京启动词元券兑付</title>
+      <description>📋 今日要闻 · 2026-12-30
+
+【AI 基础设施】
+• Trump says he will not sign bill that puts tight limits on AI chip exports
+  bbc-business · 2026-12-28 · https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss
+• Trump refuses to sign tougher AI export control bill — but will let it become la
+  theverge · 2026-12-28 · https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+• Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevi
+  techcrunch-ai · 2026-12-27 · https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+• Singapore charges former Nvidia customer Megaspeed over $162 million in alleged 
+  cnbc-top-news · 2026-12-28 · https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
+• 南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元
+  IT之家 · 2026-12-28 · https://www.ithome.com/1/048/720.htm
+
+【大模型】
+• Google says a hacker stole code from two of its Gemini AI models
+  engadget · 2026-12-29 · https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/
+• MiniMax M4 is now on InferenceX  A little post-Christmas gift for you, ahead of 
+  x-semianalysis · 2026-12-28 · https://www.x.com/SemiAnalysis_/status/2137604729249362291
+• 断网也能聊：谷歌 Gemini 测试端侧离线对话功能，支持下载 Gemma 4 模型
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/410.htm
+• 美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/389.htm
+
+【具身智能模型】
+• 字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/429.htm
+
+【智能驾驶】
+• 蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/428.htm
+• 中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/423.htm
+• 阿维塔 T09 大型六座旗舰 SUV 开启盲订：纯电 / 插混双动力，搭载华为乾崑 ADS 5+
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/397.htm
+• Tesla bans Cybercab resale without its OK, but can buy it back anytime
+  electrek · 2026-12-29 · https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/
+
+【机器人硬件】
+• 元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/430.htm
+• XPeng CEO says humanoid robots could become more profitable than its cars
+  techcrunch-ai · 2026-12-29 · https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+• 瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/419.htm
+
+【AI 消费硬件与脑机】
+• 万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/433.htm
+• 影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/372.htm
+• Get Ready for AI in Your Brain
+  wired-ai · 2026-12-29 · https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
+
+【AI Agent】
+• Claude’s office suite is a logical step toward workplace slopification
+  theverge · 2026-12-29 · https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
+• Anthropic removes Claude feature that silently scanned your devices
+  theverge · 2026-12-29 · https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+
+【💰 财经动态】
+• Ant Unit Robbyant Raises $898 Million for Humanoid Expansion
+  bloomberg-tech · 2026-12-29 · https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion
+• Nvidia’s biggest startup bets since 2023, from AI labs to robots
+  techcrunch-ai · 2026-12-29 · https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+• Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record
+  electrek · 2026-12-28 · https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/
+• 韩国半导体供应商“美国梦”受挫：建厂成本翻倍，客户需求增长不及预期
+  IT之家 · 2026-12-29 · https://www.ithome.com/1/049/401.htm
+</description>
+      <pubDate>Wed, 30 Dec 2026 05:58:03 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2026-12-30</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2026-12-30.mp3" length="20759239" type="audio/mpeg"/>
+      <itunes:duration>21:37</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/29 AI日报｜摩尔线程发布 S6000/英伟达研发 2 万亿模型/比亚迪城市领航免费</title>
       <description>📋 今日要闻 · 2026-12-29
