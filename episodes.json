@@ -1,5 +1,17 @@
 [
   {
+    "date": "2027-01-01",
+    "guid": "ai-daily-2027-01-01",
+    "title": "01/01 AI日报｜昇腾适配 DeepSeek/Gemini Flash 涨价/FSD 进入东南亚",
+    "description": "📋 今日要闻 · 2027-01-01\n\n【AI 基础设施】\n• 华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%\n  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/668.htm\n• 2026’s biggest power play\n  theverge · 2026-12-31 · https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids\n• 龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立\n  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/659.htm\n\n【大模型】\n• 潜空间编程来了！Astra 6.3 直接改 MiniMax-H3 推理态，效果炸裂\n  知识库精读 · 2026-12-31 · https://mp.weixin.qq.com/s/SQP3m6HCwbMav8kgisS7iA\n• 开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价\n  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/618.htm\n\n【具身智能模型】\n• OpenAI翁家翌炮轰具身圈：训神经网络的都是“骗钱公司”？\n  36氪 · 2026-12-31 · https://www.36kr.com/p/4135940410763014\n\n【智能驾驶】\n• 大模型进展超预期，元戎扩大 DeepSeek 前核心研究员管辖范围，27 年上半年将有新发布\n  知识库精读 · 2026-12-31 · https://mp.weixin.qq.com/s/4WoubNmG8Z0UmVaSA5Pmag\n• BOOM 🇹🇭🇲🇾 Tesla just announced FSD V14 is coming soon to Thailand and Malaysia, \n  x-ming-tesla · 2026-12-30 · https://www.x.com/tslaming/status/2138139665584804046\n• Source:   https://x.com/tesla_thailand/status/2138122907431923805?I9=aP078LjChsU\n  x-ming-tesla · 2026-12-30 · https://www.x.com/tslaming/status/2138140417250246686\n• BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it\n  electrek · 2026-12-29 · https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/\n\n【AI Agent】\n• Meta Pushes Muse Out Front as AI’s Next Big Thing\n  bloomberg-tech · 2026-12-31 · https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing\n• Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open\n  Hugging Face · 2026-12-30 · https://huggingface.co/blog/agentic-resource-discovery\n\n【股市动态】\n• Dan Ives Sees Markets Mispricing Tech Opportunities in 2027\n  bloomberg-tech · 2026-12-31 · https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video\n\n【💰 财经动态】\n• 国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料\n  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/587.htm\n• 特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间\n  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/595.htm\n• NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal\n  cnbc-top-news · 2026-12-30 · https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html\n• Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler\n  bloomberg-tech · 2026-12-31 · https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler\n",
+    "pub_date": "Fri, 01 Jan 2027 06:10:14 +0800",
+    "audio_url": "https://qingliu1617-art.github.io/kim-tech-cast/audio/2027-01-01.mp3",
+    "audio_size": 14351507,
+    "audio_mime": "audio/mpeg",
+    "duration": "14:57",
+    "cover_url": "https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"
+  },
+  {
     "date": "2026-12-31T21:52:22",
     "guid": "youtube-special-Ghu6Od2nCuA",
     "title": "特别篇：Claude Code 与 AI 编程的未来",

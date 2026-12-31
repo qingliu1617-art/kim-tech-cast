@@ -8,8 +8,8 @@
     <link>https://qingliu1617-art.github.io/kim-tech-cast</link>
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
-    <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 13:52:22 +0000</lastBuildDate>
+    <copyright>© 2027 Kim</copyright>
+    <lastBuildDate>Thu, 31 Dec 2026 22:10:14 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -19,11 +19,70 @@
       <itunes:name>Kim</itunes:name>
       <itunes:email>qingliu1617@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/brand.jpg"/>
+    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>01/01 AI日报｜昇腾适配 DeepSeek/Gemini Flash 涨价/FSD 进入东南亚</title>
+      <description>📋 今日要闻 · 2027-01-01
+
+【AI 基础设施】
+• 华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%
+  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/668.htm
+• 2026’s biggest power play
+  theverge · 2026-12-31 · https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+• 龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立
+  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/659.htm
+
+【大模型】
+• 潜空间编程来了！Astra 6.3 直接改 MiniMax-H3 推理态，效果炸裂
+  知识库精读 · 2026-12-31 · https://mp.weixin.qq.com/s/SQP3m6HCwbMav8kgisS7iA
+• 开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价
+  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/618.htm
+
+【具身智能模型】
+• OpenAI翁家翌炮轰具身圈：训神经网络的都是“骗钱公司”？
+  36氪 · 2026-12-31 · https://www.36kr.com/p/4135940410763014
+
+【智能驾驶】
+• 大模型进展超预期，元戎扩大 DeepSeek 前核心研究员管辖范围，27 年上半年将有新发布
+  知识库精读 · 2026-12-31 · https://mp.weixin.qq.com/s/4WoubNmG8Z0UmVaSA5Pmag
+• BOOM 🇹🇭🇲🇾 Tesla just announced FSD V14 is coming soon to Thailand and Malaysia, 
+  x-ming-tesla · 2026-12-30 · https://www.x.com/tslaming/status/2138139665584804046
+• Source:   https://x.com/tesla_thailand/status/2138122907431923805?I9=aP078LjChsU
+  x-ming-tesla · 2026-12-30 · https://www.x.com/tslaming/status/2138140417250246686
+• BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it
+  electrek · 2026-12-29 · https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/
+
+【AI Agent】
+• Meta Pushes Muse Out Front as AI’s Next Big Thing
+  bloomberg-tech · 2026-12-31 · https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing
+• Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open
+  Hugging Face · 2026-12-30 · https://huggingface.co/blog/agentic-resource-discovery
+
+【股市动态】
+• Dan Ives Sees Markets Mispricing Tech Opportunities in 2027
+  bloomberg-tech · 2026-12-31 · https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video
+
+【💰 财经动态】
+• 国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料
+  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/587.htm
+• 特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间
+  IT之家 · 2026-12-31 · https://www.ithome.com/1/050/595.htm
+• NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal
+  cnbc-top-news · 2026-12-30 · https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html
+• Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler
+  bloomberg-tech · 2026-12-31 · https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler
+</description>
+      <pubDate>Fri, 01 Jan 2027 06:10:14 +0800</pubDate>
+      <guid isPermaLink="false">ai-daily-2027-01-01</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/2027-01-01.mp3" length="14351507" type="audio/mpeg"/>
+      <itunes:duration>14:57</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>特别篇：Claude Code 与 AI 编程的未来</title>
       <description>YouTube 长访谈中文精华改编。
