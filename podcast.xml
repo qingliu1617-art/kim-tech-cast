@@ -9,7 +9,7 @@
     <description>AI 一日,人间一年。每日 10 分钟,纵览模型、产品、算力、应用、投融资与前沿趋势,AI 从业者精心挑选,多板块梳理,一站式掌握 AI 行业关键动态。</description>
     <language>zh-CN</language>
     <copyright>© 2026 Kim</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 22:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:52:22 +0000</lastBuildDate>
     <atom:link href="https://qingliu1617-art.github.io/kim-tech-cast/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>Kim</itunes:author>
@@ -19,11 +19,29 @@
       <itunes:name>Kim</itunes:name>
       <itunes:email>qingliu1617@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/cover.jpg"/>
+    <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/brand.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    <item>
+      <title>特别篇：Claude Code 与 AI 编程的未来</title>
+      <description>YouTube 长访谈中文精华改编。
+
+原始标题: Ghu6Od2nCuA
+频道: 
+主持人: Lex Fridman
+嘉宾: Boris Cherny 和 Katelyn Lesse
+主题: Claude Code 与 AI 编程的未来
+
+原视频: https://www.youtube.com/watch?v=Ghu6Od2nCuA</description>
+      <pubDate>Thu, 31 Dec 2026 13:52:22 +0000</pubDate>
+      <guid isPermaLink="false">youtube-special-Ghu6Od2nCuA</guid>
+      <enclosure url="https://qingliu1617-art.github.io/kim-tech-cast/audio/youtube-2026-12-31-Ghu6Od2nCuA.mp3?v=202612312152" length="12039357" type="audio/mpeg"/>
+      <itunes:duration>12:32</itunes:duration>
+      <itunes:image href="https://qingliu1617-art.github.io/kim-tech-cast/covers/youtube-2026-12-31-Ghu6Od2nCuA.jpg?v=202612312152"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/31 AI日报｜三星DRAM涨价三成/华为收入预计超万亿/地平线份额首超英伟达</title>
       <description>📋 今日要闻 · 2026-12-31
